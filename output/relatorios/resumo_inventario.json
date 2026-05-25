@@ -1,0 +1,93 @@
+{
+  "estatisticas": {
+    "total_itens": 1068,
+    "ok": 383,
+    "divergentes": 685,
+    "criticas": 488,
+    "maior_divergencia": 5786,
+    "media_divergencia": 63.26
+  },
+  "alerta_critico": true,
+  "top_divergencias": [
+    {
+      "Cód": "1513",
+      "Descrição": "Sérum Facial Renova Sofisticatto 30ml",
+      "Estoq": 0,
+      "estoque_sistema": 5786,
+      "diferenca": -5786,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "3792",
+      "Descrição": "Embalagem - Saco com Bolha - 12x18cm P",
+      "Estoq": 0,
+      "estoque_sistema": -5775,
+      "diferenca": 5775,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "3793",
+      "Descrição": "Embalagem - Saco com Bolha - 19x25cm M",
+      "Estoq": 0,
+      "estoque_sistema": -2500,
+      "diferenca": 2500,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "1081",
+      "Descrição": "Venda Tapa Olho Preta",
+      "Estoq": 0,
+      "estoque_sistema": 1473,
+      "diferenca": -1473,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "1276",
+      "Descrição": "Creme Lumina Clareador Sofisticatto 60g",
+      "Estoq": 0,
+      "estoque_sistema": 1421,
+      "diferenca": -1421,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "3592",
+      "Descrição": "Blow Girl Creme Hidratante Rosa Feminino 320ml",
+      "Estoq": 0,
+      "estoque_sistema": 1353,
+      "diferenca": -1353,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "3612",
+      "Descrição": "Vela Reuchad",
+      "Estoq": 0,
+      "estoque_sistema": 1070,
+      "diferenca": -1070,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "3860",
+      "Descrição": "Creme Clareador Mivs Corporal Axila Virilha Coxa Joelho Cotovelo",
+      "Estoq": 0,
+      "estoque_sistema": 981,
+      "diferenca": -981,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "3838",
+      "Descrição": "Embalagem - Saco com Bolha -  26x36cm GG",
+      "Estoq": 0,
+      "estoque_sistema": 800,
+      "diferenca": -800,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "1145",
+      "Descrição": "Gel Corporal Massageador Refrescante Sofisticatto 200g",
+      "Estoq": 0,
+      "estoque_sistema": 621,
+      "diferenca": -621,
+      "criticidade": "CRÍTICA"
+    }
+  ]
+}

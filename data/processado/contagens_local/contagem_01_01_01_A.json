@@ -1,0 +1,30 @@
+{
+  "localizacao": "01.01.01 A",
+  "iniciada_em": "2026-05-25T09:50:17",
+  "atualizada_em": "2026-05-25T09:50:45",
+  "resumo": {
+    "localizacao": "01.01.01 A",
+    "total_skus": 1,
+    "ok": 0,
+    "divergentes": 1,
+    "criticos": 0,
+    "nao_esperados": 0,
+    "total_bips": 0
+  },
+  "itens": [
+    {
+      "cod": "2135",
+      "descricao": "Gel Nuru Standard 500ml",
+      "localizacao": "01.01.01 A",
+      "ean": "7898929193711",
+      "marca": "Nuru",
+      "sistema": 23,
+      "contado": 0,
+      "diferenca": -23,
+      "status": "DIVERGENTE",
+      "criticidade": "ALTO"
+    }
+  ],
+  "nao_esperados": [],
+  "historico_bips": []
+}

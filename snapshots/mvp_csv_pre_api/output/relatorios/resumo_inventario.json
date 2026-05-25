@@ -1,0 +1,93 @@
+{
+  "estatisticas": {
+    "total_itens": 39,
+    "ok": 12,
+    "divergentes": 27,
+    "criticas": 26,
+    "maior_divergencia": 88,
+    "media_divergencia": 17.63
+  },
+  "alerta_critico": true,
+  "top_divergencias": [
+    {
+      "Cód": "4207",
+      "Descrição": "Bublee Vibes Intt 120gr",
+      "Estoq": 0,
+      "estoque_sistema": 88,
+      "diferenca": -88,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "4205",
+      "Descrição": "Gel O Segredo Conforto Deborah Secco Intt 17g",
+      "Estoq": 0,
+      "estoque_sistema": 40,
+      "diferenca": -40,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "4208",
+      "Descrição": "Calda Picante Suculenta Calianer Intt 30g",
+      "Estoq": 0,
+      "estoque_sistema": 33,
+      "diferenca": -33,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "4210",
+      "Descrição": "Gel Pico Pulse Menta Intt 16g",
+      "Estoq": 0,
+      "estoque_sistema": 31,
+      "diferenca": -31,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "4217",
+      "Descrição": "Perfume Layla Pherome Kalya 15ml",
+      "Estoq": 0,
+      "estoque_sistema": 20,
+      "diferenca": -20,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "4211",
+      "Descrição": "Estimulador Feminino Clitoris Satisfyer Pro 2 By Deborah Secco Intt",
+      "Estoq": 0,
+      "estoque_sistema": 20,
+      "diferenca": -20,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "4219",
+      "Descrição": "Gel Breeze com Jambu - 15g",
+      "Estoq": 0,
+      "estoque_sistema": 19,
+      "diferenca": -19,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "4209",
+      "Descrição": "Gel Deslizante Suculenta Calianer Intt 110g",
+      "Estoq": 0,
+      "estoque_sistema": 18,
+      "diferenca": -18,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "4206",
+      "Descrição": "Gel Siliconado Toque Hipnotico Deborah Secco Intt 60ml",
+      "Estoq": 0,
+      "estoque_sistema": 17,
+      "diferenca": -17,
+      "criticidade": "CRÍTICA"
+    },
+    {
+      "Cód": "4218",
+      "Descrição": "Perfume Janya Pherome Kalya 15ml",
+      "Estoq": 0,
+      "estoque_sistema": 15,
+      "diferenca": -15,
+      "criticidade": "CRÍTICA"
+    }
+  ]
+}

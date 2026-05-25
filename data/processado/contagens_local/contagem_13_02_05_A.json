@@ -1,0 +1,214 @@
+{
+  "localizacao": "13.02.05 A",
+  "iniciada_em": "2026-04-30T09:10:21",
+  "atualizada_em": "2026-04-30T12:21:32",
+  "resumo": {
+    "localizacao": "13.02.05 A",
+    "total_skus": 1,
+    "ok": 0,
+    "divergentes": 1,
+    "criticos": 0,
+    "nao_esperados": 1,
+    "total_bips": 24
+  },
+  "itens": [
+    {
+      "cod": "4149",
+      "descricao": "Gel Pico Pulse Uva Verde Intt 16g",
+      "localizacao": "13.02.05 A",
+      "ean": "7898626044491",
+      "marca": "Intt",
+      "sistema": 90,
+      "contado": 24,
+      "diferenca": -66,
+      "status": "DIVERGENTE",
+      "criticidade": "ALTO"
+    }
+  ],
+  "nao_esperados": [
+    {
+      "timestamp": "2026-04-30T12:03:52",
+      "codigo_bip": "50",
+      "codigo_normalizado": "50",
+      "localizacao": "13.02.05 A",
+      "motivo": "PRODUTO_NAO_ESPERADO_NESTA_LOCALIZACAO"
+    }
+  ],
+  "historico_bips": [
+    {
+      "timestamp": "2026-04-30T09:10:57",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:11:10",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:11:12",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:11:13",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:11:13",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:11:14",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:11:15",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:12:13",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:12:15",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:12:16",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:12:16",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:12:17",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T09:12:18",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:02:46",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:02:49",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:02:51",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:03:07",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:03:10",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:03:13",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:03:17",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:03:52",
+      "tipo": "nao_esperado",
+      "codigo_bip": "50",
+      "codigo_normalizado": "50",
+      "cod": null
+    },
+    {
+      "timestamp": "2026-04-30T12:12:04",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:13:45",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:13:48",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    },
+    {
+      "timestamp": "2026-04-30T12:18:18",
+      "tipo": "bip",
+      "codigo_bip": "7898626044491",
+      "codigo_normalizado": "7898626044491",
+      "cod": "4149"
+    }
+  ]
+}

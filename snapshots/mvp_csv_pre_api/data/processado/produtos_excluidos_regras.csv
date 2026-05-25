@@ -1,0 +1,59 @@
+﻿cod,descricao,localizacao,ean,marca,estoque_sistema,motivo_exclusao,arquivo_origem
+4034-1,Fragrância:Amolecedor de Cravos,,,labotrat,0,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+4187-1,Opção:Body Splash,,,Intt,11,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3539-1,Opção:Desodorante,,,INTT,7,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+84105,Opção:Kit Body Splash,,,Intt,7,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+3833-3,Opção:Dom - Verde Escuro,,,Kalya,44,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1967-3,Opção:Hipnos - Marrom,,,Kalya,96,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1971-3,Opção:Magnet - Cinza,,,Kalya,85,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3832-3,Opção:Mister Man - Azul,,,Kalya,19,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1970-3,Opção:Selvage - Verde,,,Kalya,53,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1969-3,Opção:Uommo - Preto,,,Kalya,28,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3896-3,Opção:Loção,,,Kalya,13,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1964-3,Opção:Perfume,,,Kalya,299,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+83774-3,Opção:Perfume e Loção,,,Kalya,13,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3980-3,Opção:Loção,,,Kalya,3,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1966-3,Opção:Perfume,,,Kalya,281,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+83944-3,Opção:Perfume e Loção,,,Kalya,3,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3796-5,Opção:Divine - Rosa bebê,,,Kalya,570,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1964-5,Opção:Lady Femme - Vermelho,,,Kalya,299,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1966-5,Opção:Power Girl - Roxo,,,Kalya,281,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3798-5,Opção:Sedução - Pink,,,Kalya,241,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1965-5,Opção:Sense Fire - Laranja,,,Kalya,17,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1968-5,Opção:Sexy - Rosa,,,Kalya,131,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3900-1,Opção:Creme Revitalizante,,,Kalya,0,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3898-1,Opção:Desodorante,,,Kalya,26,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3482-1,Opção:Esfoliante,,,Kalya,41,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3996-1,Opção:Sabonete,,,Kalya,28,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3489-1,Opção:Sérum,,,Kalya,10,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3901-1,Opção:Uniformizador,,,Kalya,52,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+84106,Kit Suculenta Calianer Gel e Calda Beijável Sabor Merengue,,7893171891934,Intt,18,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+84107,Kit Creme Clareador Axila Virilha e HIdratante Beijavel,12.11.03 A,7893171891941,Mivs,37,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+84108,Creme Hidratante e Anti Atrito Candy Girl,,7893171835969,Sofisticatto,12,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+84109,Esfoliante Corporal e Anti Atrito Candy Girl,,7893171835976,Sofisticatto,2,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+84110,Creme Hidratante Esfoliante Corporal e Anti Atrito Candy Girl,,7893171836140,Sofisticatto,2,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+84111,Perfume Body Splash e Desodorante Intimo Madame S,,7893171836171,Sofisticatto,7,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+84112,Perfume Body Splash Perfume de Calcinha e Desodorante Intimo Madame S,,7893171836164,Sofisticatto,0,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+4213-1,Opção:Gel de Limpeza,,7893171892061,Sofisticatto,12,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+84113,Opção:Kit Sérum e Gel de Limpeza,,7893171892078,Sofisticatto,12,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+2267-1,Opção:Sérum Intimo,,7893171892092,Sofisticatto,147,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+4194-1,Opção:Desodorante,,7893171892108,A sós,0,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+84114-1,Opção:Kit Desodorante e Sabonete,,7893171892115,A sós,0,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+4177-1,Opção:Sabonete,,7893171892085,A sós,13,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3843-1,Opção:Desodorante Íntimo,,7893171892146,Dokmos,33,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+84989-1,Opção:Kit Perfume e Desodorante,,7893171892122,DOKMOS,18,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3842-1,Opção:Perfume 100ml,,7893171892153,Dokmos,18,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3841-1,Opção:Perfume 15ml,,7893171892139,Dokmos,10,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+91710-1,Opção:10 Velas Reuchad,,7893171892238,Enaltecer,112,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+82960-1,Opção:11 Balões 200 Pétalas 10 Velas TE AMO,,7893171892160,Enaltecer,49,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+82961-1,Opção:11 balões 200 pétalas 10 velas LOVE,,7893171892177,Enaltecer,49,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+82975-1,Opção:5 Balões e 200 Pétalas e TE AMO,,7893171892184,Enaltecer,49,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+91735-1,Opção:5 Coração 21cm,,7893171892221,Enaltecer,86,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+91734-1,Opção:5 Coração 45cm,,7893171892214,Enaltecer,49,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3611-1,Opção:LOVE,,7893171892207,Enaltecer,57,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+3610-1,Opção:TE AMO,,7893171892191,Enaltecer,88,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+1081-1,Opção:Venda,,7893171892245,Enaltecer,0,VARIACAO_SKU_COM_HIFEN,produtos_2026-04-29-16-32-17.csv
+84117,Gel Deslizante Lubrificante e Gel Jambu Breeze,,,Feitiços,9,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+84114,Deslizantge Lubrificante e Oleo Massagem Corporal Breeze,,,Feitiços,5,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+84115,Gel Jambu e Oleo Breeze,,,Feitiços,5,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv
+84116,Deslizante Lubrificante Gel Jambu e Oleo Breeze,,,Feitiços,5,KIT_COMBO_PREFIXO_8_9,produtos_2026-04-29-16-32-17.csv

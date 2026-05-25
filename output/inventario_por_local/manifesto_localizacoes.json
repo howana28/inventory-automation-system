@@ -1,0 +1,6113 @@
+{
+  "01.01.01 A": {
+    "localizacao": "01.01.01 A",
+    "arquivo": "output\\inventario_por_local\\01_01_01_A.csv",
+    "nome_arquivo": "01_01_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 23
+  },
+  "01.01.01 B": {
+    "localizacao": "01.01.01 B",
+    "arquivo": "output\\inventario_por_local\\01_01_01_B.csv",
+    "nome_arquivo": "01_01_01_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 19
+  },
+  "01.01.02 A": {
+    "localizacao": "01.01.02 A",
+    "arquivo": "output\\inventario_por_local\\01_01_02_A.csv",
+    "nome_arquivo": "01_01_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 53
+  },
+  "01.01.02 B": {
+    "localizacao": "01.01.02 B",
+    "arquivo": "output\\inventario_por_local\\01_01_02_B.csv",
+    "nome_arquivo": "01_01_02_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 33
+  },
+  "01.01.03 A": {
+    "localizacao": "01.01.03 A",
+    "arquivo": "output\\inventario_por_local\\01_01_03_A.csv",
+    "nome_arquivo": "01_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 21
+  },
+  "01.01.03 B": {
+    "localizacao": "01.01.03 B",
+    "arquivo": "output\\inventario_por_local\\01_01_03_B.csv",
+    "nome_arquivo": "01_01_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 25
+  },
+  "01.01.04 A": {
+    "localizacao": "01.01.04 A",
+    "arquivo": "output\\inventario_por_local\\01_01_04_A.csv",
+    "nome_arquivo": "01_01_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "01.01.04 B": {
+    "localizacao": "01.01.04 B",
+    "arquivo": "output\\inventario_por_local\\01_01_04_B.csv",
+    "nome_arquivo": "01_01_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.01.05 B": {
+    "localizacao": "01.01.05 B",
+    "arquivo": "output\\inventario_por_local\\01_01_05_B.csv",
+    "nome_arquivo": "01_01_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "01.02.01 A": {
+    "localizacao": "01.02.01 A",
+    "arquivo": "output\\inventario_por_local\\01_02_01_A.csv",
+    "nome_arquivo": "01_02_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 14
+  },
+  "01.02.01 B": {
+    "localizacao": "01.02.01 B",
+    "arquivo": "output\\inventario_por_local\\01_02_01_B.csv",
+    "nome_arquivo": "01_02_01_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "01.02.02 A": {
+    "localizacao": "01.02.02 A",
+    "arquivo": "output\\inventario_por_local\\01_02_02_A.csv",
+    "nome_arquivo": "01_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 87
+  },
+  "01.02.02 B": {
+    "localizacao": "01.02.02 B",
+    "arquivo": "output\\inventario_por_local\\01_02_02_B.csv",
+    "nome_arquivo": "01_02_02_B.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 3
+  },
+  "01.02.03 A": {
+    "localizacao": "01.02.03 A",
+    "arquivo": "output\\inventario_por_local\\01_02_03_A.csv",
+    "nome_arquivo": "01_02_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 58
+  },
+  "01.02.03 B": {
+    "localizacao": "01.02.03 B",
+    "arquivo": "output\\inventario_por_local\\01_02_03_B.csv",
+    "nome_arquivo": "01_02_03_B.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 1
+  },
+  "01.02.04 A": {
+    "localizacao": "01.02.04 A",
+    "arquivo": "output\\inventario_por_local\\01_02_04_A.csv",
+    "nome_arquivo": "01_02_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.02.05 A": {
+    "localizacao": "01.02.05 A",
+    "arquivo": "output\\inventario_por_local\\01_02_05_A.csv",
+    "nome_arquivo": "01_02_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.02.05 B": {
+    "localizacao": "01.02.05 B",
+    "arquivo": "output\\inventario_por_local\\01_02_05_B.csv",
+    "nome_arquivo": "01_02_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.03.01 A": {
+    "localizacao": "01.03.01 A",
+    "arquivo": "output\\inventario_por_local\\01_03_01_A.csv",
+    "nome_arquivo": "01_03_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "01.03.02 A": {
+    "localizacao": "01.03.02 A",
+    "arquivo": "output\\inventario_por_local\\01_03_02_A.csv",
+    "nome_arquivo": "01_03_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 154
+  },
+  "01.03.02 B": {
+    "localizacao": "01.03.02 B",
+    "arquivo": "output\\inventario_por_local\\01_03_02_B.csv",
+    "nome_arquivo": "01_03_02_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.03.02 C": {
+    "localizacao": "01.03.02 C",
+    "arquivo": "output\\inventario_por_local\\01_03_02_C.csv",
+    "nome_arquivo": "01_03_02_C.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.03.03 A": {
+    "localizacao": "01.03.03 A",
+    "arquivo": "output\\inventario_por_local\\01_03_03_A.csv",
+    "nome_arquivo": "01_03_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 5
+  },
+  "01.03.04 B": {
+    "localizacao": "01.03.04 B",
+    "arquivo": "output\\inventario_por_local\\01_03_04_B.csv",
+    "nome_arquivo": "01_03_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.04.01 A": {
+    "localizacao": "01.04.01 A",
+    "arquivo": "output\\inventario_por_local\\01_04_01_A.csv",
+    "nome_arquivo": "01_04_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.04.01 C": {
+    "localizacao": "01.04.01 C",
+    "arquivo": "output\\inventario_por_local\\01_04_01_C.csv",
+    "nome_arquivo": "01_04_01_C.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 5
+  },
+  "01.04.02 A": {
+    "localizacao": "01.04.02 A",
+    "arquivo": "output\\inventario_por_local\\01_04_02_A.csv",
+    "nome_arquivo": "01_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.04.02 B": {
+    "localizacao": "01.04.02 B",
+    "arquivo": "output\\inventario_por_local\\01_04_02_B.csv",
+    "nome_arquivo": "01_04_02_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.04.02 C": {
+    "localizacao": "01.04.02 C",
+    "arquivo": "output\\inventario_por_local\\01_04_02_C.csv",
+    "nome_arquivo": "01_04_02_C.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "01.04.03 A": {
+    "localizacao": "01.04.03 A",
+    "arquivo": "output\\inventario_por_local\\01_04_03_A.csv",
+    "nome_arquivo": "01_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "01.04.03 B": {
+    "localizacao": "01.04.03 B",
+    "arquivo": "output\\inventario_por_local\\01_04_03_B.csv",
+    "nome_arquivo": "01_04_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "01.04.04 A": {
+    "localizacao": "01.04.04 A",
+    "arquivo": "output\\inventario_por_local\\01_04_04_A.csv",
+    "nome_arquivo": "01_04_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "01.04.04 B": {
+    "localizacao": "01.04.04 B",
+    "arquivo": "output\\inventario_por_local\\01_04_04_B.csv",
+    "nome_arquivo": "01_04_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 21
+  },
+  "02.01.08 A": {
+    "localizacao": "02.01.08 A",
+    "arquivo": "output\\inventario_por_local\\02_01_08_A.csv",
+    "nome_arquivo": "02_01_08_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.04.03 A": {
+    "localizacao": "02.04.03 A",
+    "arquivo": "output\\inventario_por_local\\02_04_03_A.csv",
+    "nome_arquivo": "02_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.05.06 A": {
+    "localizacao": "02.05.06 A",
+    "arquivo": "output\\inventario_por_local\\02_05_06_A.csv",
+    "nome_arquivo": "02_05_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.07.01 A": {
+    "localizacao": "02.07.01 A",
+    "arquivo": "output\\inventario_por_local\\02_07_01_A.csv",
+    "nome_arquivo": "02_07_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.08.01 A": {
+    "localizacao": "02.08.01 A",
+    "arquivo": "output\\inventario_por_local\\02_08_01_A.csv",
+    "nome_arquivo": "02_08_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.09.01 A": {
+    "localizacao": "02.09.01 A",
+    "arquivo": "output\\inventario_por_local\\02_09_01_A.csv",
+    "nome_arquivo": "02_09_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.09.03 A": {
+    "localizacao": "02.09.03 A",
+    "arquivo": "output\\inventario_por_local\\02_09_03_A.csv",
+    "nome_arquivo": "02_09_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.09.06 A": {
+    "localizacao": "02.09.06 A",
+    "arquivo": "output\\inventario_por_local\\02_09_06_A.csv",
+    "nome_arquivo": "02_09_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.10.05 A": {
+    "localizacao": "02.10.05 A",
+    "arquivo": "output\\inventario_por_local\\02_10_05_A.csv",
+    "nome_arquivo": "02_10_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.12.01 A": {
+    "localizacao": "02.12.01 A",
+    "arquivo": "output\\inventario_por_local\\02_12_01_A.csv",
+    "nome_arquivo": "02_12_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.13.05 A": {
+    "localizacao": "02.13.05 A",
+    "arquivo": "output\\inventario_por_local\\02_13_05_A.csv",
+    "nome_arquivo": "02_13_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.14.03 A": {
+    "localizacao": "02.14.03 A",
+    "arquivo": "output\\inventario_por_local\\02_14_03_A.csv",
+    "nome_arquivo": "02_14_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.16.04 A": {
+    "localizacao": "02.16.04 A",
+    "arquivo": "output\\inventario_por_local\\02_16_04_A.csv",
+    "nome_arquivo": "02_16_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.18.04 A": {
+    "localizacao": "02.18.04 A",
+    "arquivo": "output\\inventario_por_local\\02_18_04_A.csv",
+    "nome_arquivo": "02_18_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.20.04 A": {
+    "localizacao": "02.20.04 A",
+    "arquivo": "output\\inventario_por_local\\02_20_04_A.csv",
+    "nome_arquivo": "02_20_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.21.04 A": {
+    "localizacao": "02.21.04 A",
+    "arquivo": "output\\inventario_por_local\\02_21_04_A.csv",
+    "nome_arquivo": "02_21_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.22.04 A": {
+    "localizacao": "02.22.04 A",
+    "arquivo": "output\\inventario_por_local\\02_22_04_A.csv",
+    "nome_arquivo": "02_22_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.23.04 A": {
+    "localizacao": "02.23.04 A",
+    "arquivo": "output\\inventario_por_local\\02_23_04_A.csv",
+    "nome_arquivo": "02_23_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.24.03 A": {
+    "localizacao": "02.24.03 A",
+    "arquivo": "output\\inventario_por_local\\02_24_03_A.csv",
+    "nome_arquivo": "02_24_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.24.04 A": {
+    "localizacao": "02.24.04 A",
+    "arquivo": "output\\inventario_por_local\\02_24_04_A.csv",
+    "nome_arquivo": "02_24_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.24.05 A": {
+    "localizacao": "02.24.05 A",
+    "arquivo": "output\\inventario_por_local\\02_24_05_A.csv",
+    "nome_arquivo": "02_24_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.25.01 A": {
+    "localizacao": "02.25.01 A",
+    "arquivo": "output\\inventario_por_local\\02_25_01_A.csv",
+    "nome_arquivo": "02_25_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 6
+  },
+  "02.25.02 A": {
+    "localizacao": "02.25.02 A",
+    "arquivo": "output\\inventario_por_local\\02_25_02_A.csv",
+    "nome_arquivo": "02_25_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 9
+  },
+  "02.25.03 A": {
+    "localizacao": "02.25.03 A",
+    "arquivo": "output\\inventario_por_local\\02_25_03_A.csv",
+    "nome_arquivo": "02_25_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 3
+  },
+  "02.25.04 A": {
+    "localizacao": "02.25.04 A",
+    "arquivo": "output\\inventario_por_local\\02_25_04_A.csv",
+    "nome_arquivo": "02_25_04_A.csv",
+    "total_itens": 3,
+    "estoque_sistema_total": 2
+  },
+  "02.25.05 A": {
+    "localizacao": "02.25.05 A",
+    "arquivo": "output\\inventario_por_local\\02_25_05_A.csv",
+    "nome_arquivo": "02_25_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 0
+  },
+  "02.25.07 A": {
+    "localizacao": "02.25.07 A",
+    "arquivo": "output\\inventario_por_local\\02_25_07_A.csv",
+    "nome_arquivo": "02_25_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.26.01 A": {
+    "localizacao": "02.26.01 A",
+    "arquivo": "output\\inventario_por_local\\02_26_01_A.csv",
+    "nome_arquivo": "02_26_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 5
+  },
+  "02.26.02 A": {
+    "localizacao": "02.26.02 A",
+    "arquivo": "output\\inventario_por_local\\02_26_02_A.csv",
+    "nome_arquivo": "02_26_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 8
+  },
+  "02.26.03 A": {
+    "localizacao": "02.26.03 A",
+    "arquivo": "output\\inventario_por_local\\02_26_03_A.csv",
+    "nome_arquivo": "02_26_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.26.04 A": {
+    "localizacao": "02.26.04 A",
+    "arquivo": "output\\inventario_por_local\\02_26_04_A.csv",
+    "nome_arquivo": "02_26_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "02.26.05 A": {
+    "localizacao": "02.26.05 A",
+    "arquivo": "output\\inventario_por_local\\02_26_05_A.csv",
+    "nome_arquivo": "02_26_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.26.05 B": {
+    "localizacao": "02.26.05 B",
+    "arquivo": "output\\inventario_por_local\\02_26_05_B.csv",
+    "nome_arquivo": "02_26_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "02.26.07 A": {
+    "localizacao": "02.26.07 A",
+    "arquivo": "output\\inventario_por_local\\02_26_07_A.csv",
+    "nome_arquivo": "02_26_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "02.27.01 A": {
+    "localizacao": "02.27.01 A",
+    "arquivo": "output\\inventario_por_local\\02_27_01_A.csv",
+    "nome_arquivo": "02_27_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "02.27.02 A": {
+    "localizacao": "02.27.02 A",
+    "arquivo": "output\\inventario_por_local\\02_27_02_A.csv",
+    "nome_arquivo": "02_27_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 12
+  },
+  "02.27.03 A": {
+    "localizacao": "02.27.03 A",
+    "arquivo": "output\\inventario_por_local\\02_27_03_A.csv",
+    "nome_arquivo": "02_27_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 8
+  },
+  "02.27.04 A": {
+    "localizacao": "02.27.04 A",
+    "arquivo": "output\\inventario_por_local\\02_27_04_A.csv",
+    "nome_arquivo": "02_27_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "02.27.05 A": {
+    "localizacao": "02.27.05 A",
+    "arquivo": "output\\inventario_por_local\\02_27_05_A.csv",
+    "nome_arquivo": "02_27_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "02.27.06 A": {
+    "localizacao": "02.27.06 A",
+    "arquivo": "output\\inventario_por_local\\02_27_06_A.csv",
+    "nome_arquivo": "02_27_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.27.07 A": {
+    "localizacao": "02.27.07 A",
+    "arquivo": "output\\inventario_por_local\\02_27_07_A.csv",
+    "nome_arquivo": "02_27_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "02.27.08 A": {
+    "localizacao": "02.27.08 A",
+    "arquivo": "output\\inventario_por_local\\02_27_08_A.csv",
+    "nome_arquivo": "02_27_08_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "02.28.01 A": {
+    "localizacao": "02.28.01 A",
+    "arquivo": "output\\inventario_por_local\\02_28_01_A.csv",
+    "nome_arquivo": "02_28_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 12
+  },
+  "02.28.02 A": {
+    "localizacao": "02.28.02 A",
+    "arquivo": "output\\inventario_por_local\\02_28_02_A.csv",
+    "nome_arquivo": "02_28_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 4
+  },
+  "02.28.03 A": {
+    "localizacao": "02.28.03 A",
+    "arquivo": "output\\inventario_por_local\\02_28_03_A.csv",
+    "nome_arquivo": "02_28_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "02.28.04 A": {
+    "localizacao": "02.28.04 A",
+    "arquivo": "output\\inventario_por_local\\02_28_04_A.csv",
+    "nome_arquivo": "02_28_04_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 4
+  },
+  "02.28.05 A": {
+    "localizacao": "02.28.05 A",
+    "arquivo": "output\\inventario_por_local\\02_28_05_A.csv",
+    "nome_arquivo": "02_28_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "02.28.06 A": {
+    "localizacao": "02.28.06 A",
+    "arquivo": "output\\inventario_por_local\\02_28_06_A.csv",
+    "nome_arquivo": "02_28_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "02.28.07 A": {
+    "localizacao": "02.28.07 A",
+    "arquivo": "output\\inventario_por_local\\02_28_07_A.csv",
+    "nome_arquivo": "02_28_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "02.28.08 A": {
+    "localizacao": "02.28.08 A",
+    "arquivo": "output\\inventario_por_local\\02_28_08_A.csv",
+    "nome_arquivo": "02_28_08_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "02.29.01 A": {
+    "localizacao": "02.29.01 A",
+    "arquivo": "output\\inventario_por_local\\02_29_01_A.csv",
+    "nome_arquivo": "02_29_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 22
+  },
+  "02.29.02 A": {
+    "localizacao": "02.29.02 A",
+    "arquivo": "output\\inventario_por_local\\02_29_02_A.csv",
+    "nome_arquivo": "02_29_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 2
+  },
+  "02.29.04 A": {
+    "localizacao": "02.29.04 A",
+    "arquivo": "output\\inventario_por_local\\02_29_04_A.csv",
+    "nome_arquivo": "02_29_04_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 2
+  },
+  "02.29.05 A": {
+    "localizacao": "02.29.05 A",
+    "arquivo": "output\\inventario_por_local\\02_29_05_A.csv",
+    "nome_arquivo": "02_29_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.29.06 A": {
+    "localizacao": "02.29.06 A",
+    "arquivo": "output\\inventario_por_local\\02_29_06_A.csv",
+    "nome_arquivo": "02_29_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "02.29.07 A": {
+    "localizacao": "02.29.07 A",
+    "arquivo": "output\\inventario_por_local\\02_29_07_A.csv",
+    "nome_arquivo": "02_29_07_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 4
+  },
+  "02.29.08 A": {
+    "localizacao": "02.29.08 A",
+    "arquivo": "output\\inventario_por_local\\02_29_08_A.csv",
+    "nome_arquivo": "02_29_08_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "02.29.09 A": {
+    "localizacao": "02.29.09 A",
+    "arquivo": "output\\inventario_por_local\\02_29_09_A.csv",
+    "nome_arquivo": "02_29_09_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "02.30.01 A": {
+    "localizacao": "02.30.01 A",
+    "arquivo": "output\\inventario_por_local\\02_30_01_A.csv",
+    "nome_arquivo": "02_30_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 26
+  },
+  "02.30.02 A": {
+    "localizacao": "02.30.02 A",
+    "arquivo": "output\\inventario_por_local\\02_30_02_A.csv",
+    "nome_arquivo": "02_30_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "02.30.03 A": {
+    "localizacao": "02.30.03 A",
+    "arquivo": "output\\inventario_por_local\\02_30_03_A.csv",
+    "nome_arquivo": "02_30_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 21
+  },
+  "02.30.04 A": {
+    "localizacao": "02.30.04 A",
+    "arquivo": "output\\inventario_por_local\\02_30_04_A.csv",
+    "nome_arquivo": "02_30_04_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 4
+  },
+  "02.30.05 A": {
+    "localizacao": "02.30.05 A",
+    "arquivo": "output\\inventario_por_local\\02_30_05_A.csv",
+    "nome_arquivo": "02_30_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "02.30.06 A": {
+    "localizacao": "02.30.06 A",
+    "arquivo": "output\\inventario_por_local\\02_30_06_A.csv",
+    "nome_arquivo": "02_30_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "02.30.07 A": {
+    "localizacao": "02.30.07 A",
+    "arquivo": "output\\inventario_por_local\\02_30_07_A.csv",
+    "nome_arquivo": "02_30_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "02.30.08 A": {
+    "localizacao": "02.30.08 A",
+    "arquivo": "output\\inventario_por_local\\02_30_08_A.csv",
+    "nome_arquivo": "02_30_08_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 1
+  },
+  "02.30.09 A": {
+    "localizacao": "02.30.09 A",
+    "arquivo": "output\\inventario_por_local\\02_30_09_A.csv",
+    "nome_arquivo": "02_30_09_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "07.01.02 A": {
+    "localizacao": "07.01.02 A",
+    "arquivo": "output\\inventario_por_local\\07_01_02_A.csv",
+    "nome_arquivo": "07_01_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 22
+  },
+  "07.01.03 A": {
+    "localizacao": "07.01.03 A",
+    "arquivo": "output\\inventario_por_local\\07_01_03_A.csv",
+    "nome_arquivo": "07_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 55
+  },
+  "07.01.04 A": {
+    "localizacao": "07.01.04 A",
+    "arquivo": "output\\inventario_por_local\\07_01_04_A.csv",
+    "nome_arquivo": "07_01_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "07.01.05 A": {
+    "localizacao": "07.01.05 A",
+    "arquivo": "output\\inventario_por_local\\07_01_05_A.csv",
+    "nome_arquivo": "07_01_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "07.01.06 A": {
+    "localizacao": "07.01.06 A",
+    "arquivo": "output\\inventario_por_local\\07_01_06_A.csv",
+    "nome_arquivo": "07_01_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 33
+  },
+  "07.01.07 A": {
+    "localizacao": "07.01.07 A",
+    "arquivo": "output\\inventario_por_local\\07_01_07_A.csv",
+    "nome_arquivo": "07_01_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "07.02.02 A": {
+    "localizacao": "07.02.02 A",
+    "arquivo": "output\\inventario_por_local\\07_02_02_A.csv",
+    "nome_arquivo": "07_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "07.02.03 A": {
+    "localizacao": "07.02.03 A",
+    "arquivo": "output\\inventario_por_local\\07_02_03_A.csv",
+    "nome_arquivo": "07_02_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 62
+  },
+  "07.03.02 A": {
+    "localizacao": "07.03.02 A",
+    "arquivo": "output\\inventario_por_local\\07_03_02_A.csv",
+    "nome_arquivo": "07_03_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "07.03.03 A": {
+    "localizacao": "07.03.03 A",
+    "arquivo": "output\\inventario_por_local\\07_03_03_A.csv",
+    "nome_arquivo": "07_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 51
+  },
+  "07.03.04 A": {
+    "localizacao": "07.03.04 A",
+    "arquivo": "output\\inventario_por_local\\07_03_04_A.csv",
+    "nome_arquivo": "07_03_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "07.03.05 A": {
+    "localizacao": "07.03.05 A",
+    "arquivo": "output\\inventario_por_local\\07_03_05_A.csv",
+    "nome_arquivo": "07_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 46
+  },
+  "07.04.02 A": {
+    "localizacao": "07.04.02 A",
+    "arquivo": "output\\inventario_por_local\\07_04_02_A.csv",
+    "nome_arquivo": "07_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "07.04.03 A": {
+    "localizacao": "07.04.03 A",
+    "arquivo": "output\\inventario_por_local\\07_04_03_A.csv",
+    "nome_arquivo": "07_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "07.04.04 A": {
+    "localizacao": "07.04.04 A",
+    "arquivo": "output\\inventario_por_local\\07_04_04_A.csv",
+    "nome_arquivo": "07_04_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "07.04.05 A": {
+    "localizacao": "07.04.05 A",
+    "arquivo": "output\\inventario_por_local\\07_04_05_A.csv",
+    "nome_arquivo": "07_04_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "07.05.02 A": {
+    "localizacao": "07.05.02 A",
+    "arquivo": "output\\inventario_por_local\\07_05_02_A.csv",
+    "nome_arquivo": "07_05_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "07.05.03 A": {
+    "localizacao": "07.05.03 A",
+    "arquivo": "output\\inventario_por_local\\07_05_03_A.csv",
+    "nome_arquivo": "07_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "07.05.04 A": {
+    "localizacao": "07.05.04 A",
+    "arquivo": "output\\inventario_por_local\\07_05_04_A.csv",
+    "nome_arquivo": "07_05_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "07.05.05 A": {
+    "localizacao": "07.05.05 A",
+    "arquivo": "output\\inventario_por_local\\07_05_05_A.csv",
+    "nome_arquivo": "07_05_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "07.05.06 A": {
+    "localizacao": "07.05.06 A",
+    "arquivo": "output\\inventario_por_local\\07_05_06_A.csv",
+    "nome_arquivo": "07_05_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "07.06.01 A": {
+    "localizacao": "07.06.01 A",
+    "arquivo": "output\\inventario_por_local\\07_06_01_A.csv",
+    "nome_arquivo": "07_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "07.06.02 A": {
+    "localizacao": "07.06.02 A",
+    "arquivo": "output\\inventario_por_local\\07_06_02_A.csv",
+    "nome_arquivo": "07_06_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "07.06.03 A": {
+    "localizacao": "07.06.03 A",
+    "arquivo": "output\\inventario_por_local\\07_06_03_A.csv",
+    "nome_arquivo": "07_06_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 28
+  },
+  "07.06.05 A": {
+    "localizacao": "07.06.05 A",
+    "arquivo": "output\\inventario_por_local\\07_06_05_A.csv",
+    "nome_arquivo": "07_06_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "07.06.06 A": {
+    "localizacao": "07.06.06 A",
+    "arquivo": "output\\inventario_por_local\\07_06_06_A.csv",
+    "nome_arquivo": "07_06_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "07.06.07 A": {
+    "localizacao": "07.06.07 A",
+    "arquivo": "output\\inventario_por_local\\07_06_07_A.csv",
+    "nome_arquivo": "07_06_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "07.07.01 A": {
+    "localizacao": "07.07.01 A",
+    "arquivo": "output\\inventario_por_local\\07_07_01_A.csv",
+    "nome_arquivo": "07_07_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "07.07.02 A": {
+    "localizacao": "07.07.02 A",
+    "arquivo": "output\\inventario_por_local\\07_07_02_A.csv",
+    "nome_arquivo": "07_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "07.07.03 A": {
+    "localizacao": "07.07.03 A",
+    "arquivo": "output\\inventario_por_local\\07_07_03_A.csv",
+    "nome_arquivo": "07_07_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "07.07.04 A": {
+    "localizacao": "07.07.04 A",
+    "arquivo": "output\\inventario_por_local\\07_07_04_A.csv",
+    "nome_arquivo": "07_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 21
+  },
+  "07.07.05 A": {
+    "localizacao": "07.07.05 A",
+    "arquivo": "output\\inventario_por_local\\07_07_05_A.csv",
+    "nome_arquivo": "07_07_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 19
+  },
+  "07.07.06 A": {
+    "localizacao": "07.07.06 A",
+    "arquivo": "output\\inventario_por_local\\07_07_06_A.csv",
+    "nome_arquivo": "07_07_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "07.08.01 A": {
+    "localizacao": "07.08.01 A",
+    "arquivo": "output\\inventario_por_local\\07_08_01_A.csv",
+    "nome_arquivo": "07_08_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "07.08.02 A": {
+    "localizacao": "07.08.02 A",
+    "arquivo": "output\\inventario_por_local\\07_08_02_A.csv",
+    "nome_arquivo": "07_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 18
+  },
+  "07.08.03 A": {
+    "localizacao": "07.08.03 A",
+    "arquivo": "output\\inventario_por_local\\07_08_03_A.csv",
+    "nome_arquivo": "07_08_03_A.csv",
+    "total_itens": 3,
+    "estoque_sistema_total": 28
+  },
+  "07.08.04 A": {
+    "localizacao": "07.08.04 A",
+    "arquivo": "output\\inventario_por_local\\07_08_04_A.csv",
+    "nome_arquivo": "07_08_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "07.08.05 A": {
+    "localizacao": "07.08.05 A",
+    "arquivo": "output\\inventario_por_local\\07_08_05_A.csv",
+    "nome_arquivo": "07_08_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 19
+  },
+  "07.08.06 A": {
+    "localizacao": "07.08.06 A",
+    "arquivo": "output\\inventario_por_local\\07_08_06_A.csv",
+    "nome_arquivo": "07_08_06_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 28
+  },
+  "07.08.07 A": {
+    "localizacao": "07.08.07 A",
+    "arquivo": "output\\inventario_por_local\\07_08_07_A.csv",
+    "nome_arquivo": "07_08_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 33
+  },
+  "07.09.04 A": {
+    "localizacao": "07.09.04 A",
+    "arquivo": "output\\inventario_por_local\\07_09_04_A.csv",
+    "nome_arquivo": "07_09_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "07.10.02 A": {
+    "localizacao": "07.10.02 A",
+    "arquivo": "output\\inventario_por_local\\07_10_02_A.csv",
+    "nome_arquivo": "07_10_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 19
+  },
+  "07.10.02 B": {
+    "localizacao": "07.10.02 B",
+    "arquivo": "output\\inventario_por_local\\07_10_02_B.csv",
+    "nome_arquivo": "07_10_02_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "07.10.03 A": {
+    "localizacao": "07.10.03 A",
+    "arquivo": "output\\inventario_por_local\\07_10_03_A.csv",
+    "nome_arquivo": "07_10_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 16
+  },
+  "07.10.04 A": {
+    "localizacao": "07.10.04 A",
+    "arquivo": "output\\inventario_por_local\\07_10_04_A.csv",
+    "nome_arquivo": "07_10_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "07.10.05 A": {
+    "localizacao": "07.10.05 A",
+    "arquivo": "output\\inventario_por_local\\07_10_05_A.csv",
+    "nome_arquivo": "07_10_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 27
+  },
+  "07.10.05 B": {
+    "localizacao": "07.10.05 B",
+    "arquivo": "output\\inventario_por_local\\07_10_05_B.csv",
+    "nome_arquivo": "07_10_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "07.10.06 A": {
+    "localizacao": "07.10.06 A",
+    "arquivo": "output\\inventario_por_local\\07_10_06_A.csv",
+    "nome_arquivo": "07_10_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "07.10.06 B": {
+    "localizacao": "07.10.06 B",
+    "arquivo": "output\\inventario_por_local\\07_10_06_B.csv",
+    "nome_arquivo": "07_10_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "07.10.07 A": {
+    "localizacao": "07.10.07 A",
+    "arquivo": "output\\inventario_por_local\\07_10_07_A.csv",
+    "nome_arquivo": "07_10_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 22
+  },
+  "07.10.07 B": {
+    "localizacao": "07.10.07 B",
+    "arquivo": "output\\inventario_por_local\\07_10_07_B.csv",
+    "nome_arquivo": "07_10_07_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 23
+  },
+  "08.01.01 A": {
+    "localizacao": "08.01.01 A",
+    "arquivo": "output\\inventario_por_local\\08_01_01_A.csv",
+    "nome_arquivo": "08_01_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.01.02 A": {
+    "localizacao": "08.01.02 A",
+    "arquivo": "output\\inventario_por_local\\08_01_02_A.csv",
+    "nome_arquivo": "08_01_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 82
+  },
+  "08.01.03 A": {
+    "localizacao": "08.01.03 A",
+    "arquivo": "output\\inventario_por_local\\08_01_03_A.csv",
+    "nome_arquivo": "08_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.01.04 A": {
+    "localizacao": "08.01.04 A",
+    "arquivo": "output\\inventario_por_local\\08_01_04_A.csv",
+    "nome_arquivo": "08_01_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "08.01.05 A": {
+    "localizacao": "08.01.05 A",
+    "arquivo": "output\\inventario_por_local\\08_01_05_A.csv",
+    "nome_arquivo": "08_01_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 26
+  },
+  "08.01.06 A": {
+    "localizacao": "08.01.06 A",
+    "arquivo": "output\\inventario_por_local\\08_01_06_A.csv",
+    "nome_arquivo": "08_01_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.01.07 A": {
+    "localizacao": "08.01.07 A",
+    "arquivo": "output\\inventario_por_local\\08_01_07_A.csv",
+    "nome_arquivo": "08_01_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.02.01 A": {
+    "localizacao": "08.02.01 A",
+    "arquivo": "output\\inventario_por_local\\08_02_01_A.csv",
+    "nome_arquivo": "08_02_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.02.02 A": {
+    "localizacao": "08.02.02 A",
+    "arquivo": "output\\inventario_por_local\\08_02_02_A.csv",
+    "nome_arquivo": "08_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.02.03 A": {
+    "localizacao": "08.02.03 A",
+    "arquivo": "output\\inventario_por_local\\08_02_03_A.csv",
+    "nome_arquivo": "08_02_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "08.03.01 A": {
+    "localizacao": "08.03.01 A",
+    "arquivo": "output\\inventario_por_local\\08_03_01_A.csv",
+    "nome_arquivo": "08_03_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "08.03.02 A": {
+    "localizacao": "08.03.02 A",
+    "arquivo": "output\\inventario_por_local\\08_03_02_A.csv",
+    "nome_arquivo": "08_03_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.03.03 A": {
+    "localizacao": "08.03.03 A",
+    "arquivo": "output\\inventario_por_local\\08_03_03_A.csv",
+    "nome_arquivo": "08_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.03.04 A": {
+    "localizacao": "08.03.04 A",
+    "arquivo": "output\\inventario_por_local\\08_03_04_A.csv",
+    "nome_arquivo": "08_03_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "08.03.05 A": {
+    "localizacao": "08.03.05 A",
+    "arquivo": "output\\inventario_por_local\\08_03_05_A.csv",
+    "nome_arquivo": "08_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.03.06 A": {
+    "localizacao": "08.03.06 A",
+    "arquivo": "output\\inventario_por_local\\08_03_06_A.csv",
+    "nome_arquivo": "08_03_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.04.01 A": {
+    "localizacao": "08.04.01 A",
+    "arquivo": "output\\inventario_por_local\\08_04_01_A.csv",
+    "nome_arquivo": "08_04_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "08.04.02 A": {
+    "localizacao": "08.04.02 A",
+    "arquivo": "output\\inventario_por_local\\08_04_02_A.csv",
+    "nome_arquivo": "08_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "08.04.02 B": {
+    "localizacao": "08.04.02 B",
+    "arquivo": "output\\inventario_por_local\\08_04_02_B.csv",
+    "nome_arquivo": "08_04_02_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "08.04.03 A": {
+    "localizacao": "08.04.03 A",
+    "arquivo": "output\\inventario_por_local\\08_04_03_A.csv",
+    "nome_arquivo": "08_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.04.03 B": {
+    "localizacao": "08.04.03 B",
+    "arquivo": "output\\inventario_por_local\\08_04_03_B.csv",
+    "nome_arquivo": "08_04_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.04.04 A": {
+    "localizacao": "08.04.04 A",
+    "arquivo": "output\\inventario_por_local\\08_04_04_A.csv",
+    "nome_arquivo": "08_04_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "08.04.04 B": {
+    "localizacao": "08.04.04 B",
+    "arquivo": "output\\inventario_por_local\\08_04_04_B.csv",
+    "nome_arquivo": "08_04_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "08.04.05 A": {
+    "localizacao": "08.04.05 A",
+    "arquivo": "output\\inventario_por_local\\08_04_05_A.csv",
+    "nome_arquivo": "08_04_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.04.05 B": {
+    "localizacao": "08.04.05 B",
+    "arquivo": "output\\inventario_por_local\\08_04_05_B.csv",
+    "nome_arquivo": "08_04_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 18
+  },
+  "08.04.06 A": {
+    "localizacao": "08.04.06 A",
+    "arquivo": "output\\inventario_por_local\\08_04_06_A.csv",
+    "nome_arquivo": "08_04_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.05.01 A": {
+    "localizacao": "08.05.01 A",
+    "arquivo": "output\\inventario_por_local\\08_05_01_A.csv",
+    "nome_arquivo": "08_05_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 70
+  },
+  "08.05.03 A": {
+    "localizacao": "08.05.03 A",
+    "arquivo": "output\\inventario_por_local\\08_05_03_A.csv",
+    "nome_arquivo": "08_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 28
+  },
+  "08.05.04 A": {
+    "localizacao": "08.05.04 A",
+    "arquivo": "output\\inventario_por_local\\08_05_04_A.csv",
+    "nome_arquivo": "08_05_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 22
+  },
+  "08.05.05 A": {
+    "localizacao": "08.05.05 A",
+    "arquivo": "output\\inventario_por_local\\08_05_05_A.csv",
+    "nome_arquivo": "08_05_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 22
+  },
+  "08.06.01 A": {
+    "localizacao": "08.06.01 A",
+    "arquivo": "output\\inventario_por_local\\08_06_01_A.csv",
+    "nome_arquivo": "08_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "08.06.02 A": {
+    "localizacao": "08.06.02 A",
+    "arquivo": "output\\inventario_por_local\\08_06_02_A.csv",
+    "nome_arquivo": "08_06_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "08.06.03 A": {
+    "localizacao": "08.06.03 A",
+    "arquivo": "output\\inventario_por_local\\08_06_03_A.csv",
+    "nome_arquivo": "08_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "08.06.04 A": {
+    "localizacao": "08.06.04 A",
+    "arquivo": "output\\inventario_por_local\\08_06_04_A.csv",
+    "nome_arquivo": "08_06_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 14
+  },
+  "08.06.05 A": {
+    "localizacao": "08.06.05 A",
+    "arquivo": "output\\inventario_por_local\\08_06_05_A.csv",
+    "nome_arquivo": "08_06_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "08.06.06 A": {
+    "localizacao": "08.06.06 A",
+    "arquivo": "output\\inventario_por_local\\08_06_06_A.csv",
+    "nome_arquivo": "08_06_06_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 8
+  },
+  "08.07.01 A": {
+    "localizacao": "08.07.01 A",
+    "arquivo": "output\\inventario_por_local\\08_07_01_A.csv",
+    "nome_arquivo": "08_07_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "08.07.02 A": {
+    "localizacao": "08.07.02 A",
+    "arquivo": "output\\inventario_por_local\\08_07_02_A.csv",
+    "nome_arquivo": "08_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "08.07.03 A": {
+    "localizacao": "08.07.03 A",
+    "arquivo": "output\\inventario_por_local\\08_07_03_A.csv",
+    "nome_arquivo": "08_07_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 7
+  },
+  "08.07.04 A": {
+    "localizacao": "08.07.04 A",
+    "arquivo": "output\\inventario_por_local\\08_07_04_A.csv",
+    "nome_arquivo": "08_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "08.07.05 A": {
+    "localizacao": "08.07.05 A",
+    "arquivo": "output\\inventario_por_local\\08_07_05_A.csv",
+    "nome_arquivo": "08_07_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "08.07.06 A": {
+    "localizacao": "08.07.06 A",
+    "arquivo": "output\\inventario_por_local\\08_07_06_A.csv",
+    "nome_arquivo": "08_07_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "08.07.07 A": {
+    "localizacao": "08.07.07 A",
+    "arquivo": "output\\inventario_por_local\\08_07_07_A.csv",
+    "nome_arquivo": "08_07_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "08.08.01 A": {
+    "localizacao": "08.08.01 A",
+    "arquivo": "output\\inventario_por_local\\08_08_01_A.csv",
+    "nome_arquivo": "08_08_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 17
+  },
+  "08.08.02 A": {
+    "localizacao": "08.08.02 A",
+    "arquivo": "output\\inventario_por_local\\08_08_02_A.csv",
+    "nome_arquivo": "08_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 23
+  },
+  "08.08.03 A": {
+    "localizacao": "08.08.03 A",
+    "arquivo": "output\\inventario_por_local\\08_08_03_A.csv",
+    "nome_arquivo": "08_08_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "08.08.04 A": {
+    "localizacao": "08.08.04 A",
+    "arquivo": "output\\inventario_por_local\\08_08_04_A.csv",
+    "nome_arquivo": "08_08_04_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 26
+  },
+  "08.08.05 A": {
+    "localizacao": "08.08.05 A",
+    "arquivo": "output\\inventario_por_local\\08_08_05_A.csv",
+    "nome_arquivo": "08_08_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "08.08.06 A": {
+    "localizacao": "08.08.06 A",
+    "arquivo": "output\\inventario_por_local\\08_08_06_A.csv",
+    "nome_arquivo": "08_08_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 17
+  },
+  "08.08.07 A": {
+    "localizacao": "08.08.07 A",
+    "arquivo": "output\\inventario_por_local\\08_08_07_A.csv",
+    "nome_arquivo": "08_08_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "08.09.01 A": {
+    "localizacao": "08.09.01 A",
+    "arquivo": "output\\inventario_por_local\\08_09_01_A.csv",
+    "nome_arquivo": "08_09_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 23
+  },
+  "08.09.02 A": {
+    "localizacao": "08.09.02 A",
+    "arquivo": "output\\inventario_por_local\\08_09_02_A.csv",
+    "nome_arquivo": "08_09_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 30
+  },
+  "08.09.03 A": {
+    "localizacao": "08.09.03 A",
+    "arquivo": "output\\inventario_por_local\\08_09_03_A.csv",
+    "nome_arquivo": "08_09_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 35
+  },
+  "08.09.05 A": {
+    "localizacao": "08.09.05 A",
+    "arquivo": "output\\inventario_por_local\\08_09_05_A.csv",
+    "nome_arquivo": "08_09_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "08.09.06 A": {
+    "localizacao": "08.09.06 A",
+    "arquivo": "output\\inventario_por_local\\08_09_06_A.csv",
+    "nome_arquivo": "08_09_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "08.09.07 A": {
+    "localizacao": "08.09.07 A",
+    "arquivo": "output\\inventario_por_local\\08_09_07_A.csv",
+    "nome_arquivo": "08_09_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 19
+  },
+  "08.10.02 A": {
+    "localizacao": "08.10.02 A",
+    "arquivo": "output\\inventario_por_local\\08_10_02_A.csv",
+    "nome_arquivo": "08_10_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.10.03 A": {
+    "localizacao": "08.10.03 A",
+    "arquivo": "output\\inventario_por_local\\08_10_03_A.csv",
+    "nome_arquivo": "08_10_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 55
+  },
+  "08.10.04 A": {
+    "localizacao": "08.10.04 A",
+    "arquivo": "output\\inventario_por_local\\08_10_04_A.csv",
+    "nome_arquivo": "08_10_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 14
+  },
+  "08.10.04 B": {
+    "localizacao": "08.10.04 B",
+    "arquivo": "output\\inventario_por_local\\08_10_04_B.csv",
+    "nome_arquivo": "08_10_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "08.10.05 A": {
+    "localizacao": "08.10.05 A",
+    "arquivo": "output\\inventario_por_local\\08_10_05_A.csv",
+    "nome_arquivo": "08_10_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 26
+  },
+  "08.10.06 A": {
+    "localizacao": "08.10.06 A",
+    "arquivo": "output\\inventario_por_local\\08_10_06_A.csv",
+    "nome_arquivo": "08_10_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "08.11.01 A": {
+    "localizacao": "08.11.01 A",
+    "arquivo": "output\\inventario_por_local\\08_11_01_A.csv",
+    "nome_arquivo": "08_11_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 0
+  },
+  "08.11.02 A": {
+    "localizacao": "08.11.02 A",
+    "arquivo": "output\\inventario_por_local\\08_11_02_A.csv",
+    "nome_arquivo": "08_11_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "08.11.03 A": {
+    "localizacao": "08.11.03 A",
+    "arquivo": "output\\inventario_por_local\\08_11_03_A.csv",
+    "nome_arquivo": "08_11_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 13
+  },
+  "08.11.04 A": {
+    "localizacao": "08.11.04 A",
+    "arquivo": "output\\inventario_por_local\\08_11_04_A.csv",
+    "nome_arquivo": "08_11_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "08.11.05 A": {
+    "localizacao": "08.11.05 A",
+    "arquivo": "output\\inventario_por_local\\08_11_05_A.csv",
+    "nome_arquivo": "08_11_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 7
+  },
+  "08.11.05 B": {
+    "localizacao": "08.11.05 B",
+    "arquivo": "output\\inventario_por_local\\08_11_05_B.csv",
+    "nome_arquivo": "08_11_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 19
+  },
+  "08.11.06 A": {
+    "localizacao": "08.11.06 A",
+    "arquivo": "output\\inventario_por_local\\08_11_06_A.csv",
+    "nome_arquivo": "08_11_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.01.02 A": {
+    "localizacao": "09.01.02 A",
+    "arquivo": "output\\inventario_por_local\\09_01_02_A.csv",
+    "nome_arquivo": "09_01_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 66
+  },
+  "09.01.03 A": {
+    "localizacao": "09.01.03 A",
+    "arquivo": "output\\inventario_por_local\\09_01_03_A.csv",
+    "nome_arquivo": "09_01_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 49
+  },
+  "09.01.04 A": {
+    "localizacao": "09.01.04 A",
+    "arquivo": "output\\inventario_por_local\\09_01_04_A.csv",
+    "nome_arquivo": "09_01_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "09.01.06 A": {
+    "localizacao": "09.01.06 A",
+    "arquivo": "output\\inventario_por_local\\09_01_06_A.csv",
+    "nome_arquivo": "09_01_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.01.07 A": {
+    "localizacao": "09.01.07 A",
+    "arquivo": "output\\inventario_por_local\\09_01_07_A.csv",
+    "nome_arquivo": "09_01_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "09.02.01 A": {
+    "localizacao": "09.02.01 A",
+    "arquivo": "output\\inventario_por_local\\09_02_01_A.csv",
+    "nome_arquivo": "09_02_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 13
+  },
+  "09.02.02 A": {
+    "localizacao": "09.02.02 A",
+    "arquivo": "output\\inventario_por_local\\09_02_02_A.csv",
+    "nome_arquivo": "09_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 19
+  },
+  "09.02.03 A": {
+    "localizacao": "09.02.03 A",
+    "arquivo": "output\\inventario_por_local\\09_02_03_A.csv",
+    "nome_arquivo": "09_02_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 43
+  },
+  "09.02.04 A": {
+    "localizacao": "09.02.04 A",
+    "arquivo": "output\\inventario_por_local\\09_02_04_A.csv",
+    "nome_arquivo": "09_02_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "09.02.05 A": {
+    "localizacao": "09.02.05 A",
+    "arquivo": "output\\inventario_por_local\\09_02_05_A.csv",
+    "nome_arquivo": "09_02_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.02.06 A": {
+    "localizacao": "09.02.06 A",
+    "arquivo": "output\\inventario_por_local\\09_02_06_A.csv",
+    "nome_arquivo": "09_02_06_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 2
+  },
+  "09.02.07 A": {
+    "localizacao": "09.02.07 A",
+    "arquivo": "output\\inventario_por_local\\09_02_07_A.csv",
+    "nome_arquivo": "09_02_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "09.03.01 A": {
+    "localizacao": "09.03.01 A",
+    "arquivo": "output\\inventario_por_local\\09_03_01_A.csv",
+    "nome_arquivo": "09_03_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.03.02 A": {
+    "localizacao": "09.03.02 A",
+    "arquivo": "output\\inventario_por_local\\09_03_02_A.csv",
+    "nome_arquivo": "09_03_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "09.03.03 A": {
+    "localizacao": "09.03.03 A",
+    "arquivo": "output\\inventario_por_local\\09_03_03_A.csv",
+    "nome_arquivo": "09_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.03.04 A": {
+    "localizacao": "09.03.04 A",
+    "arquivo": "output\\inventario_por_local\\09_03_04_A.csv",
+    "nome_arquivo": "09_03_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "09.03.05 A": {
+    "localizacao": "09.03.05 A",
+    "arquivo": "output\\inventario_por_local\\09_03_05_A.csv",
+    "nome_arquivo": "09_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "09.03.06 A": {
+    "localizacao": "09.03.06 A",
+    "arquivo": "output\\inventario_por_local\\09_03_06_A.csv",
+    "nome_arquivo": "09_03_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.03.07 A": {
+    "localizacao": "09.03.07 A",
+    "arquivo": "output\\inventario_por_local\\09_03_07_A.csv",
+    "nome_arquivo": "09_03_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "09.04.01 A": {
+    "localizacao": "09.04.01 A",
+    "arquivo": "output\\inventario_por_local\\09_04_01_A.csv",
+    "nome_arquivo": "09_04_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 17
+  },
+  "09.04.02 A": {
+    "localizacao": "09.04.02 A",
+    "arquivo": "output\\inventario_por_local\\09_04_02_A.csv",
+    "nome_arquivo": "09_04_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 2
+  },
+  "09.04.03 A": {
+    "localizacao": "09.04.03 A",
+    "arquivo": "output\\inventario_por_local\\09_04_03_A.csv",
+    "nome_arquivo": "09_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "09.04.04 A": {
+    "localizacao": "09.04.04 A",
+    "arquivo": "output\\inventario_por_local\\09_04_04_A.csv",
+    "nome_arquivo": "09_04_04_A.csv",
+    "total_itens": 3,
+    "estoque_sistema_total": 2
+  },
+  "09.04.05 A": {
+    "localizacao": "09.04.05 A",
+    "arquivo": "output\\inventario_por_local\\09_04_05_A.csv",
+    "nome_arquivo": "09_04_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "09.04.06 A": {
+    "localizacao": "09.04.06 A",
+    "arquivo": "output\\inventario_por_local\\09_04_06_A.csv",
+    "nome_arquivo": "09_04_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "09.05.01 A": {
+    "localizacao": "09.05.01 A",
+    "arquivo": "output\\inventario_por_local\\09_05_01_A.csv",
+    "nome_arquivo": "09_05_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 30
+  },
+  "09.05.02 A": {
+    "localizacao": "09.05.02 A",
+    "arquivo": "output\\inventario_por_local\\09_05_02_A.csv",
+    "nome_arquivo": "09_05_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "09.05.03 A": {
+    "localizacao": "09.05.03 A",
+    "arquivo": "output\\inventario_por_local\\09_05_03_A.csv",
+    "nome_arquivo": "09_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "09.05.04 A": {
+    "localizacao": "09.05.04 A",
+    "arquivo": "output\\inventario_por_local\\09_05_04_A.csv",
+    "nome_arquivo": "09_05_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 22
+  },
+  "09.05.06 A": {
+    "localizacao": "09.05.06 A",
+    "arquivo": "output\\inventario_por_local\\09_05_06_A.csv",
+    "nome_arquivo": "09_05_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "09.06.02 A": {
+    "localizacao": "09.06.02 A",
+    "arquivo": "output\\inventario_por_local\\09_06_02_A.csv",
+    "nome_arquivo": "09_06_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "09.06.03 A": {
+    "localizacao": "09.06.03 A",
+    "arquivo": "output\\inventario_por_local\\09_06_03_A.csv",
+    "nome_arquivo": "09_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.06.04 A": {
+    "localizacao": "09.06.04 A",
+    "arquivo": "output\\inventario_por_local\\09_06_04_A.csv",
+    "nome_arquivo": "09_06_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 18
+  },
+  "09.06.05 A": {
+    "localizacao": "09.06.05 A",
+    "arquivo": "output\\inventario_por_local\\09_06_05_A.csv",
+    "nome_arquivo": "09_06_05_A.csv",
+    "total_itens": 3,
+    "estoque_sistema_total": 6
+  },
+  "09.06.06 A": {
+    "localizacao": "09.06.06 A",
+    "arquivo": "output\\inventario_por_local\\09_06_06_A.csv",
+    "nome_arquivo": "09_06_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.06.07 A": {
+    "localizacao": "09.06.07 A",
+    "arquivo": "output\\inventario_por_local\\09_06_07_A.csv",
+    "nome_arquivo": "09_06_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.07.01 A": {
+    "localizacao": "09.07.01 A",
+    "arquivo": "output\\inventario_por_local\\09_07_01_A.csv",
+    "nome_arquivo": "09_07_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "09.07.02 A": {
+    "localizacao": "09.07.02 A",
+    "arquivo": "output\\inventario_por_local\\09_07_02_A.csv",
+    "nome_arquivo": "09_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.07.03 A": {
+    "localizacao": "09.07.03 A",
+    "arquivo": "output\\inventario_por_local\\09_07_03_A.csv",
+    "nome_arquivo": "09_07_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "09.07.04 A": {
+    "localizacao": "09.07.04 A",
+    "arquivo": "output\\inventario_por_local\\09_07_04_A.csv",
+    "nome_arquivo": "09_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "09.07.05 A": {
+    "localizacao": "09.07.05 A",
+    "arquivo": "output\\inventario_por_local\\09_07_05_A.csv",
+    "nome_arquivo": "09_07_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "09.08.01 A": {
+    "localizacao": "09.08.01 A",
+    "arquivo": "output\\inventario_por_local\\09_08_01_A.csv",
+    "nome_arquivo": "09_08_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "09.08.02 A": {
+    "localizacao": "09.08.02 A",
+    "arquivo": "output\\inventario_por_local\\09_08_02_A.csv",
+    "nome_arquivo": "09_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.08.03 A": {
+    "localizacao": "09.08.03 A",
+    "arquivo": "output\\inventario_por_local\\09_08_03_A.csv",
+    "nome_arquivo": "09_08_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "09.09.05 A": {
+    "localizacao": "09.09.05 A",
+    "arquivo": "output\\inventario_por_local\\09_09_05_A.csv",
+    "nome_arquivo": "09_09_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.10.02 A": {
+    "localizacao": "09.10.02 A",
+    "arquivo": "output\\inventario_por_local\\09_10_02_A.csv",
+    "nome_arquivo": "09_10_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.10.03 A": {
+    "localizacao": "09.10.03 A",
+    "arquivo": "output\\inventario_por_local\\09_10_03_A.csv",
+    "nome_arquivo": "09_10_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "09.11.01 A": {
+    "localizacao": "09.11.01 A",
+    "arquivo": "output\\inventario_por_local\\09_11_01_A.csv",
+    "nome_arquivo": "09_11_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "10.03.02A": {
+    "localizacao": "10.03.02A",
+    "arquivo": "output\\inventario_por_local\\10_03_02A.csv",
+    "nome_arquivo": "10_03_02A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 37
+  },
+  "10.03.03 A": {
+    "localizacao": "10.03.03 A",
+    "arquivo": "output\\inventario_por_local\\10_03_03_A.csv",
+    "nome_arquivo": "10_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "10.03.04 A": {
+    "localizacao": "10.03.04 A",
+    "arquivo": "output\\inventario_por_local\\10_03_04_A.csv",
+    "nome_arquivo": "10_03_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "10.04.01 A": {
+    "localizacao": "10.04.01 A",
+    "arquivo": "output\\inventario_por_local\\10_04_01_A.csv",
+    "nome_arquivo": "10_04_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "10.04.01 B": {
+    "localizacao": "10.04.01 B",
+    "arquivo": "output\\inventario_por_local\\10_04_01_B.csv",
+    "nome_arquivo": "10_04_01_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "10.04.02 A": {
+    "localizacao": "10.04.02 A",
+    "arquivo": "output\\inventario_por_local\\10_04_02_A.csv",
+    "nome_arquivo": "10_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "10.04.02 B": {
+    "localizacao": "10.04.02 B",
+    "arquivo": "output\\inventario_por_local\\10_04_02_B.csv",
+    "nome_arquivo": "10_04_02_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "10.04.03 A": {
+    "localizacao": "10.04.03 A",
+    "arquivo": "output\\inventario_por_local\\10_04_03_A.csv",
+    "nome_arquivo": "10_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "10.04.03 B": {
+    "localizacao": "10.04.03 B",
+    "arquivo": "output\\inventario_por_local\\10_04_03_B.csv",
+    "nome_arquivo": "10_04_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "10.04.04 A": {
+    "localizacao": "10.04.04 A",
+    "arquivo": "output\\inventario_por_local\\10_04_04_A.csv",
+    "nome_arquivo": "10_04_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "10.04.05 B": {
+    "localizacao": "10.04.05 B",
+    "arquivo": "output\\inventario_por_local\\10_04_05_B.csv",
+    "nome_arquivo": "10_04_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "10.04.06 C": {
+    "localizacao": "10.04.06 C",
+    "arquivo": "output\\inventario_por_local\\10_04_06_C.csv",
+    "nome_arquivo": "10_04_06_C.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "10.05.01 A": {
+    "localizacao": "10.05.01 A",
+    "arquivo": "output\\inventario_por_local\\10_05_01_A.csv",
+    "nome_arquivo": "10_05_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 0
+  },
+  "10.05.02 A": {
+    "localizacao": "10.05.02 A",
+    "arquivo": "output\\inventario_por_local\\10_05_02_A.csv",
+    "nome_arquivo": "10_05_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 3
+  },
+  "10.05.03 A": {
+    "localizacao": "10.05.03 A",
+    "arquivo": "output\\inventario_por_local\\10_05_03_A.csv",
+    "nome_arquivo": "10_05_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 2
+  },
+  "10.05.04 A": {
+    "localizacao": "10.05.04 A",
+    "arquivo": "output\\inventario_por_local\\10_05_04_A.csv",
+    "nome_arquivo": "10_05_04_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 0
+  },
+  "10.05.05 A": {
+    "localizacao": "10.05.05 A",
+    "arquivo": "output\\inventario_por_local\\10_05_05_A.csv",
+    "nome_arquivo": "10_05_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 34
+  },
+  "10.05.06 A": {
+    "localizacao": "10.05.06 A",
+    "arquivo": "output\\inventario_por_local\\10_05_06_A.csv",
+    "nome_arquivo": "10_05_06_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 18
+  },
+  "10.05.07 A": {
+    "localizacao": "10.05.07 A",
+    "arquivo": "output\\inventario_por_local\\10_05_07_A.csv",
+    "nome_arquivo": "10_05_07_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 10
+  },
+  "10.06.01 A": {
+    "localizacao": "10.06.01 A",
+    "arquivo": "output\\inventario_por_local\\10_06_01_A.csv",
+    "nome_arquivo": "10_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "10.06.02 A": {
+    "localizacao": "10.06.02 A",
+    "arquivo": "output\\inventario_por_local\\10_06_02_A.csv",
+    "nome_arquivo": "10_06_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "10.06.03 A": {
+    "localizacao": "10.06.03 A",
+    "arquivo": "output\\inventario_por_local\\10_06_03_A.csv",
+    "nome_arquivo": "10_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "10.06.04 A": {
+    "localizacao": "10.06.04 A",
+    "arquivo": "output\\inventario_por_local\\10_06_04_A.csv",
+    "nome_arquivo": "10_06_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "10.06.05 A": {
+    "localizacao": "10.06.05 A",
+    "arquivo": "output\\inventario_por_local\\10_06_05_A.csv",
+    "nome_arquivo": "10_06_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 10
+  },
+  "10.06.06 A": {
+    "localizacao": "10.06.06 A",
+    "arquivo": "output\\inventario_por_local\\10_06_06_A.csv",
+    "nome_arquivo": "10_06_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 17
+  },
+  "10.06.07 A": {
+    "localizacao": "10.06.07 A",
+    "arquivo": "output\\inventario_por_local\\10_06_07_A.csv",
+    "nome_arquivo": "10_06_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "10.07.01 A": {
+    "localizacao": "10.07.01 A",
+    "arquivo": "output\\inventario_por_local\\10_07_01_A.csv",
+    "nome_arquivo": "10_07_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "10.07.02 A": {
+    "localizacao": "10.07.02 A",
+    "arquivo": "output\\inventario_por_local\\10_07_02_A.csv",
+    "nome_arquivo": "10_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "10.07.04 A": {
+    "localizacao": "10.07.04 A",
+    "arquivo": "output\\inventario_por_local\\10_07_04_A.csv",
+    "nome_arquivo": "10_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 176
+  },
+  "10.07.05 A": {
+    "localizacao": "10.07.05 A",
+    "arquivo": "output\\inventario_por_local\\10_07_05_A.csv",
+    "nome_arquivo": "10_07_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 1
+  },
+  "10.07.06 A": {
+    "localizacao": "10.07.06 A",
+    "arquivo": "output\\inventario_por_local\\10_07_06_A.csv",
+    "nome_arquivo": "10_07_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "10.07.07 A": {
+    "localizacao": "10.07.07 A",
+    "arquivo": "output\\inventario_por_local\\10_07_07_A.csv",
+    "nome_arquivo": "10_07_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "10.07.07 C": {
+    "localizacao": "10.07.07 C",
+    "arquivo": "output\\inventario_por_local\\10_07_07_C.csv",
+    "nome_arquivo": "10_07_07_C.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "10.08.01 A": {
+    "localizacao": "10.08.01 A",
+    "arquivo": "output\\inventario_por_local\\10_08_01_A.csv",
+    "nome_arquivo": "10_08_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "10.08.02 A": {
+    "localizacao": "10.08.02 A",
+    "arquivo": "output\\inventario_por_local\\10_08_02_A.csv",
+    "nome_arquivo": "10_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 83
+  },
+  "10.08.03 A": {
+    "localizacao": "10.08.03 A",
+    "arquivo": "output\\inventario_por_local\\10_08_03_A.csv",
+    "nome_arquivo": "10_08_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 107
+  },
+  "10.08.04 A": {
+    "localizacao": "10.08.04 A",
+    "arquivo": "output\\inventario_por_local\\10_08_04_A.csv",
+    "nome_arquivo": "10_08_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "10.08.05 A": {
+    "localizacao": "10.08.05 A",
+    "arquivo": "output\\inventario_por_local\\10_08_05_A.csv",
+    "nome_arquivo": "10_08_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 42
+  },
+  "10.08.06 A": {
+    "localizacao": "10.08.06 A",
+    "arquivo": "output\\inventario_por_local\\10_08_06_A.csv",
+    "nome_arquivo": "10_08_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 25
+  },
+  "10.08.07 A": {
+    "localizacao": "10.08.07 A",
+    "arquivo": "output\\inventario_por_local\\10_08_07_A.csv",
+    "nome_arquivo": "10_08_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "10.09.01 A": {
+    "localizacao": "10.09.01 A",
+    "arquivo": "output\\inventario_por_local\\10_09_01_A.csv",
+    "nome_arquivo": "10_09_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "10.09.02 A": {
+    "localizacao": "10.09.02 A",
+    "arquivo": "output\\inventario_por_local\\10_09_02_A.csv",
+    "nome_arquivo": "10_09_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 66
+  },
+  "10.09.03 A": {
+    "localizacao": "10.09.03 A",
+    "arquivo": "output\\inventario_por_local\\10_09_03_A.csv",
+    "nome_arquivo": "10_09_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 610
+  },
+  "10.09.04 A": {
+    "localizacao": "10.09.04 A",
+    "arquivo": "output\\inventario_por_local\\10_09_04_A.csv",
+    "nome_arquivo": "10_09_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 14
+  },
+  "10.09.05 A": {
+    "localizacao": "10.09.05 A",
+    "arquivo": "output\\inventario_por_local\\10_09_05_A.csv",
+    "nome_arquivo": "10_09_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 20
+  },
+  "10.09.05 B": {
+    "localizacao": "10.09.05 B",
+    "arquivo": "output\\inventario_por_local\\10_09_05_B.csv",
+    "nome_arquivo": "10_09_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 23
+  },
+  "10.09.06 A": {
+    "localizacao": "10.09.06 A",
+    "arquivo": "output\\inventario_por_local\\10_09_06_A.csv",
+    "nome_arquivo": "10_09_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "10.09.07 A": {
+    "localizacao": "10.09.07 A",
+    "arquivo": "output\\inventario_por_local\\10_09_07_A.csv",
+    "nome_arquivo": "10_09_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "10.10.01 A": {
+    "localizacao": "10.10.01 A",
+    "arquivo": "output\\inventario_por_local\\10_10_01_A.csv",
+    "nome_arquivo": "10_10_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "10.10.02 A": {
+    "localizacao": "10.10.02 A",
+    "arquivo": "output\\inventario_por_local\\10_10_02_A.csv",
+    "nome_arquivo": "10_10_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 46
+  },
+  "10.10.03 A": {
+    "localizacao": "10.10.03 A",
+    "arquivo": "output\\inventario_por_local\\10_10_03_A.csv",
+    "nome_arquivo": "10_10_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 27
+  },
+  "10.10.04 A": {
+    "localizacao": "10.10.04 A",
+    "arquivo": "output\\inventario_por_local\\10_10_04_A.csv",
+    "nome_arquivo": "10_10_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 62
+  },
+  "10.10.06 A": {
+    "localizacao": "10.10.06 A",
+    "arquivo": "output\\inventario_por_local\\10_10_06_A.csv",
+    "nome_arquivo": "10_10_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "10.10.07 A": {
+    "localizacao": "10.10.07 A",
+    "arquivo": "output\\inventario_por_local\\10_10_07_A.csv",
+    "nome_arquivo": "10_10_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "10.11.01 A": {
+    "localizacao": "10.11.01 A",
+    "arquivo": "output\\inventario_por_local\\10_11_01_A.csv",
+    "nome_arquivo": "10_11_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 23
+  },
+  "10.11.02 A": {
+    "localizacao": "10.11.02 A",
+    "arquivo": "output\\inventario_por_local\\10_11_02_A.csv",
+    "nome_arquivo": "10_11_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 75
+  },
+  "10.11.03 A": {
+    "localizacao": "10.11.03 A",
+    "arquivo": "output\\inventario_por_local\\10_11_03_A.csv",
+    "nome_arquivo": "10_11_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": -1
+  },
+  "10.11.05 A": {
+    "localizacao": "10.11.05 A",
+    "arquivo": "output\\inventario_por_local\\10_11_05_A.csv",
+    "nome_arquivo": "10_11_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "10.11.07 A": {
+    "localizacao": "10.11.07 A",
+    "arquivo": "output\\inventario_por_local\\10_11_07_A.csv",
+    "nome_arquivo": "10_11_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.01.02 A": {
+    "localizacao": "11.01.02 A",
+    "arquivo": "output\\inventario_por_local\\11_01_02_A.csv",
+    "nome_arquivo": "11_01_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 1353
+  },
+  "11.01.03 A": {
+    "localizacao": "11.01.03 A",
+    "arquivo": "output\\inventario_por_local\\11_01_03_A.csv",
+    "nome_arquivo": "11_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.02.01 A": {
+    "localizacao": "11.02.01 A",
+    "arquivo": "output\\inventario_por_local\\11_02_01_A.csv",
+    "nome_arquivo": "11_02_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "11.02.02 A": {
+    "localizacao": "11.02.02 A",
+    "arquivo": "output\\inventario_por_local\\11_02_02_A.csv",
+    "nome_arquivo": "11_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 48
+  },
+  "11.02.03 A": {
+    "localizacao": "11.02.03 A",
+    "arquivo": "output\\inventario_por_local\\11_02_03_A.csv",
+    "nome_arquivo": "11_02_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 5
+  },
+  "11.02.04 A": {
+    "localizacao": "11.02.04 A",
+    "arquivo": "output\\inventario_por_local\\11_02_04_A.csv",
+    "nome_arquivo": "11_02_04_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 11
+  },
+  "11.02.05 A": {
+    "localizacao": "11.02.05 A",
+    "arquivo": "output\\inventario_por_local\\11_02_05_A.csv",
+    "nome_arquivo": "11_02_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 17
+  },
+  "11.02.06 A": {
+    "localizacao": "11.02.06 A",
+    "arquivo": "output\\inventario_por_local\\11_02_06_A.csv",
+    "nome_arquivo": "11_02_06_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 194
+  },
+  "11.03.01 A": {
+    "localizacao": "11.03.01 A",
+    "arquivo": "output\\inventario_por_local\\11_03_01_A.csv",
+    "nome_arquivo": "11_03_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 2
+  },
+  "11.03.02 A": {
+    "localizacao": "11.03.02 A",
+    "arquivo": "output\\inventario_por_local\\11_03_02_A.csv",
+    "nome_arquivo": "11_03_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 6
+  },
+  "11.03.03 A": {
+    "localizacao": "11.03.03 A",
+    "arquivo": "output\\inventario_por_local\\11_03_03_A.csv",
+    "nome_arquivo": "11_03_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 0
+  },
+  "11.03.04 A": {
+    "localizacao": "11.03.04 A",
+    "arquivo": "output\\inventario_por_local\\11_03_04_A.csv",
+    "nome_arquivo": "11_03_04_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 3
+  },
+  "11.03.05 A": {
+    "localizacao": "11.03.05 A",
+    "arquivo": "output\\inventario_por_local\\11_03_05_A.csv",
+    "nome_arquivo": "11_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "11.03.06 A": {
+    "localizacao": "11.03.06 A",
+    "arquivo": "output\\inventario_por_local\\11_03_06_A.csv",
+    "nome_arquivo": "11_03_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.04.01 A": {
+    "localizacao": "11.04.01 A",
+    "arquivo": "output\\inventario_por_local\\11_04_01_A.csv",
+    "nome_arquivo": "11_04_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.04.02 A": {
+    "localizacao": "11.04.02 A",
+    "arquivo": "output\\inventario_por_local\\11_04_02_A.csv",
+    "nome_arquivo": "11_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.04.03 A": {
+    "localizacao": "11.04.03 A",
+    "arquivo": "output\\inventario_por_local\\11_04_03_A.csv",
+    "nome_arquivo": "11_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.04.05 A": {
+    "localizacao": "11.04.05 A",
+    "arquivo": "output\\inventario_por_local\\11_04_05_A.csv",
+    "nome_arquivo": "11_04_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.05.02 A": {
+    "localizacao": "11.05.02 A",
+    "arquivo": "output\\inventario_por_local\\11_05_02_A.csv",
+    "nome_arquivo": "11_05_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.05.03 A": {
+    "localizacao": "11.05.03 A",
+    "arquivo": "output\\inventario_por_local\\11_05_03_A.csv",
+    "nome_arquivo": "11_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.05.04 A": {
+    "localizacao": "11.05.04 A",
+    "arquivo": "output\\inventario_por_local\\11_05_04_A.csv",
+    "nome_arquivo": "11_05_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.05.05 A": {
+    "localizacao": "11.05.05 A",
+    "arquivo": "output\\inventario_por_local\\11_05_05_A.csv",
+    "nome_arquivo": "11_05_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.06.01 A": {
+    "localizacao": "11.06.01 A",
+    "arquivo": "output\\inventario_por_local\\11_06_01_A.csv",
+    "nome_arquivo": "11_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.06.03 A": {
+    "localizacao": "11.06.03 A",
+    "arquivo": "output\\inventario_por_local\\11_06_03_A.csv",
+    "nome_arquivo": "11_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.06.05 A": {
+    "localizacao": "11.06.05 A",
+    "arquivo": "output\\inventario_por_local\\11_06_05_A.csv",
+    "nome_arquivo": "11_06_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.06.07 A": {
+    "localizacao": "11.06.07 A",
+    "arquivo": "output\\inventario_por_local\\11_06_07_A.csv",
+    "nome_arquivo": "11_06_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.07.02 A": {
+    "localizacao": "11.07.02 A",
+    "arquivo": "output\\inventario_por_local\\11_07_02_A.csv",
+    "nome_arquivo": "11_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.07.04 A": {
+    "localizacao": "11.07.04 A",
+    "arquivo": "output\\inventario_por_local\\11_07_04_A.csv",
+    "nome_arquivo": "11_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.07.06 A": {
+    "localizacao": "11.07.06 A",
+    "arquivo": "output\\inventario_por_local\\11_07_06_A.csv",
+    "nome_arquivo": "11_07_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "11.11.02 A": {
+    "localizacao": "11.11.02 A",
+    "arquivo": "output\\inventario_por_local\\11_11_02_A.csv",
+    "nome_arquivo": "11_11_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.01.03 A": {
+    "localizacao": "12.01.03 A",
+    "arquivo": "output\\inventario_por_local\\12_01_03_A.csv",
+    "nome_arquivo": "12_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.01.05 A": {
+    "localizacao": "12.01.05 A",
+    "arquivo": "output\\inventario_por_local\\12_01_05_A.csv",
+    "nome_arquivo": "12_01_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.02.05 A": {
+    "localizacao": "12.02.05 A",
+    "arquivo": "output\\inventario_por_local\\12_02_05_A.csv",
+    "nome_arquivo": "12_02_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.03.05 A": {
+    "localizacao": "12.03.05 A",
+    "arquivo": "output\\inventario_por_local\\12_03_05_A.csv",
+    "nome_arquivo": "12_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.04.03 A": {
+    "localizacao": "12.04.03 A",
+    "arquivo": "output\\inventario_por_local\\12_04_03_A.csv",
+    "nome_arquivo": "12_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.04.06 A": {
+    "localizacao": "12.04.06 A",
+    "arquivo": "output\\inventario_por_local\\12_04_06_A.csv",
+    "nome_arquivo": "12_04_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.05.02 A": {
+    "localizacao": "12.05.02 A",
+    "arquivo": "output\\inventario_por_local\\12_05_02_A.csv",
+    "nome_arquivo": "12_05_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.05.03 A": {
+    "localizacao": "12.05.03 A",
+    "arquivo": "output\\inventario_por_local\\12_05_03_A.csv",
+    "nome_arquivo": "12_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.05.05 A": {
+    "localizacao": "12.05.05 A",
+    "arquivo": "output\\inventario_por_local\\12_05_05_A.csv",
+    "nome_arquivo": "12_05_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.05.06 B": {
+    "localizacao": "12.05.06 B",
+    "arquivo": "output\\inventario_por_local\\12_05_06_B.csv",
+    "nome_arquivo": "12_05_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.06.01 A": {
+    "localizacao": "12.06.01 A",
+    "arquivo": "output\\inventario_por_local\\12_06_01_A.csv",
+    "nome_arquivo": "12_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.06.02 A": {
+    "localizacao": "12.06.02 A",
+    "arquivo": "output\\inventario_por_local\\12_06_02_A.csv",
+    "nome_arquivo": "12_06_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.06.03 A": {
+    "localizacao": "12.06.03 A",
+    "arquivo": "output\\inventario_por_local\\12_06_03_A.csv",
+    "nome_arquivo": "12_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.06.04 A": {
+    "localizacao": "12.06.04 A",
+    "arquivo": "output\\inventario_por_local\\12_06_04_A.csv",
+    "nome_arquivo": "12_06_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.06.06 A": {
+    "localizacao": "12.06.06 A",
+    "arquivo": "output\\inventario_por_local\\12_06_06_A.csv",
+    "nome_arquivo": "12_06_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": -2
+  },
+  "12.07.01 A": {
+    "localizacao": "12.07.01 A",
+    "arquivo": "output\\inventario_por_local\\12_07_01_A.csv",
+    "nome_arquivo": "12_07_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.07.02 A": {
+    "localizacao": "12.07.02 A",
+    "arquivo": "output\\inventario_por_local\\12_07_02_A.csv",
+    "nome_arquivo": "12_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 80
+  },
+  "12.07.03 A": {
+    "localizacao": "12.07.03 A",
+    "arquivo": "output\\inventario_por_local\\12_07_03_A.csv",
+    "nome_arquivo": "12_07_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": -1
+  },
+  "12.07.04 A": {
+    "localizacao": "12.07.04 A",
+    "arquivo": "output\\inventario_por_local\\12_07_04_A.csv",
+    "nome_arquivo": "12_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.07.05 A": {
+    "localizacao": "12.07.05 A",
+    "arquivo": "output\\inventario_por_local\\12_07_05_A.csv",
+    "nome_arquivo": "12_07_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.07.07 A": {
+    "localizacao": "12.07.07 A",
+    "arquivo": "output\\inventario_por_local\\12_07_07_A.csv",
+    "nome_arquivo": "12_07_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.08.01 A": {
+    "localizacao": "12.08.01 A",
+    "arquivo": "output\\inventario_por_local\\12_08_01_A.csv",
+    "nome_arquivo": "12_08_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 19
+  },
+  "12.08.02 A": {
+    "localizacao": "12.08.02 A",
+    "arquivo": "output\\inventario_por_local\\12_08_02_A.csv",
+    "nome_arquivo": "12_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.08.03 A": {
+    "localizacao": "12.08.03 A",
+    "arquivo": "output\\inventario_por_local\\12_08_03_A.csv",
+    "nome_arquivo": "12_08_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 99
+  },
+  "12.08.04 A": {
+    "localizacao": "12.08.04 A",
+    "arquivo": "output\\inventario_por_local\\12_08_04_A.csv",
+    "nome_arquivo": "12_08_04_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 8
+  },
+  "12.08.05 A": {
+    "localizacao": "12.08.05 A",
+    "arquivo": "output\\inventario_por_local\\12_08_05_A.csv",
+    "nome_arquivo": "12_08_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "12.08.06 A": {
+    "localizacao": "12.08.06 A",
+    "arquivo": "output\\inventario_por_local\\12_08_06_A.csv",
+    "nome_arquivo": "12_08_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "12.08.07 A": {
+    "localizacao": "12.08.07 A",
+    "arquivo": "output\\inventario_por_local\\12_08_07_A.csv",
+    "nome_arquivo": "12_08_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "12.09.01 A": {
+    "localizacao": "12.09.01 A",
+    "arquivo": "output\\inventario_por_local\\12_09_01_A.csv",
+    "nome_arquivo": "12_09_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 2
+  },
+  "12.09.02 A": {
+    "localizacao": "12.09.02 A",
+    "arquivo": "output\\inventario_por_local\\12_09_02_A.csv",
+    "nome_arquivo": "12_09_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 43
+  },
+  "12.09.03 A": {
+    "localizacao": "12.09.03 A",
+    "arquivo": "output\\inventario_por_local\\12_09_03_A.csv",
+    "nome_arquivo": "12_09_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 22
+  },
+  "12.09.04 A": {
+    "localizacao": "12.09.04 A",
+    "arquivo": "output\\inventario_por_local\\12_09_04_A.csv",
+    "nome_arquivo": "12_09_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.09.05 A": {
+    "localizacao": "12.09.05 A",
+    "arquivo": "output\\inventario_por_local\\12_09_05_A.csv",
+    "nome_arquivo": "12_09_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 34
+  },
+  "12.09.06 A": {
+    "localizacao": "12.09.06 A",
+    "arquivo": "output\\inventario_por_local\\12_09_06_A.csv",
+    "nome_arquivo": "12_09_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 48
+  },
+  "12.09.07 A": {
+    "localizacao": "12.09.07 A",
+    "arquivo": "output\\inventario_por_local\\12_09_07_A.csv",
+    "nome_arquivo": "12_09_07_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 5
+  },
+  "12.10.01 A": {
+    "localizacao": "12.10.01 A",
+    "arquivo": "output\\inventario_por_local\\12_10_01_A.csv",
+    "nome_arquivo": "12_10_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "12.10.02 A": {
+    "localizacao": "12.10.02 A",
+    "arquivo": "output\\inventario_por_local\\12_10_02_A.csv",
+    "nome_arquivo": "12_10_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": -2
+  },
+  "12.10.04 A": {
+    "localizacao": "12.10.04 A",
+    "arquivo": "output\\inventario_por_local\\12_10_04_A.csv",
+    "nome_arquivo": "12_10_04_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 98
+  },
+  "12.10.06 A": {
+    "localizacao": "12.10.06 A",
+    "arquivo": "output\\inventario_por_local\\12_10_06_A.csv",
+    "nome_arquivo": "12_10_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "12.11.01 A": {
+    "localizacao": "12.11.01 A",
+    "arquivo": "output\\inventario_por_local\\12_11_01_A.csv",
+    "nome_arquivo": "12_11_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 241
+  },
+  "12.11.02 A": {
+    "localizacao": "12.11.02 A",
+    "arquivo": "output\\inventario_por_local\\12_11_02_A.csv",
+    "nome_arquivo": "12_11_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 391
+  },
+  "12.11.03 A": {
+    "localizacao": "12.11.03 A",
+    "arquivo": "output\\inventario_por_local\\12_11_03_A.csv",
+    "nome_arquivo": "12_11_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 981
+  },
+  "12.11.07 A": {
+    "localizacao": "12.11.07 A",
+    "arquivo": "output\\inventario_por_local\\12_11_07_A.csv",
+    "nome_arquivo": "12_11_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.01.01 A": {
+    "localizacao": "13.01.01 A",
+    "arquivo": "output\\inventario_por_local\\13_01_01_A.csv",
+    "nome_arquivo": "13_01_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 55
+  },
+  "13.01.02 A": {
+    "localizacao": "13.01.02 A",
+    "arquivo": "output\\inventario_por_local\\13_01_02_A.csv",
+    "nome_arquivo": "13_01_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "13.01.03 A": {
+    "localizacao": "13.01.03 A",
+    "arquivo": "output\\inventario_por_local\\13_01_03_A.csv",
+    "nome_arquivo": "13_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 314
+  },
+  "13.01.04 A": {
+    "localizacao": "13.01.04 A",
+    "arquivo": "output\\inventario_por_local\\13_01_04_A.csv",
+    "nome_arquivo": "13_01_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "13.01.05 A": {
+    "localizacao": "13.01.05 A",
+    "arquivo": "output\\inventario_por_local\\13_01_05_A.csv",
+    "nome_arquivo": "13_01_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.01.06 A": {
+    "localizacao": "13.01.06 A",
+    "arquivo": "output\\inventario_por_local\\13_01_06_A.csv",
+    "nome_arquivo": "13_01_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "13.01.07 A": {
+    "localizacao": "13.01.07 A",
+    "arquivo": "output\\inventario_por_local\\13_01_07_A.csv",
+    "nome_arquivo": "13_01_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "13.02.01 A": {
+    "localizacao": "13.02.01 A",
+    "arquivo": "output\\inventario_por_local\\13_02_01_A.csv",
+    "nome_arquivo": "13_02_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 80
+  },
+  "13.02.02 A": {
+    "localizacao": "13.02.02 A",
+    "arquivo": "output\\inventario_por_local\\13_02_02_A.csv",
+    "nome_arquivo": "13_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "13.02.03 A": {
+    "localizacao": "13.02.03 A",
+    "arquivo": "output\\inventario_por_local\\13_02_03_A.csv",
+    "nome_arquivo": "13_02_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "13.02.04 A": {
+    "localizacao": "13.02.04 A",
+    "arquivo": "output\\inventario_por_local\\13_02_04_A.csv",
+    "nome_arquivo": "13_02_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 60
+  },
+  "13.02.05 A": {
+    "localizacao": "13.02.05 A",
+    "arquivo": "output\\inventario_por_local\\13_02_05_A.csv",
+    "nome_arquivo": "13_02_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 87
+  },
+  "13.02.06 A": {
+    "localizacao": "13.02.06 A",
+    "arquivo": "output\\inventario_por_local\\13_02_06_A.csv",
+    "nome_arquivo": "13_02_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 98
+  },
+  "13.02.07 A": {
+    "localizacao": "13.02.07 A",
+    "arquivo": "output\\inventario_por_local\\13_02_07_A.csv",
+    "nome_arquivo": "13_02_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 30
+  },
+  "13.02.07 B": {
+    "localizacao": "13.02.07 B",
+    "arquivo": "output\\inventario_por_local\\13_02_07_B.csv",
+    "nome_arquivo": "13_02_07_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "13.03.01 A": {
+    "localizacao": "13.03.01 A",
+    "arquivo": "output\\inventario_por_local\\13_03_01_A.csv",
+    "nome_arquivo": "13_03_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "13.03.02 A": {
+    "localizacao": "13.03.02 A",
+    "arquivo": "output\\inventario_por_local\\13_03_02_A.csv",
+    "nome_arquivo": "13_03_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 54
+  },
+  "13.03.03 A": {
+    "localizacao": "13.03.03 A",
+    "arquivo": "output\\inventario_por_local\\13_03_03_A.csv",
+    "nome_arquivo": "13_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "13.03.04 B": {
+    "localizacao": "13.03.04 B",
+    "arquivo": "output\\inventario_por_local\\13_03_04_B.csv",
+    "nome_arquivo": "13_03_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "13.03.05 A": {
+    "localizacao": "13.03.05 A",
+    "arquivo": "output\\inventario_por_local\\13_03_05_A.csv",
+    "nome_arquivo": "13_03_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 0
+  },
+  "13.03.06 A": {
+    "localizacao": "13.03.06 A",
+    "arquivo": "output\\inventario_por_local\\13_03_06_A.csv",
+    "nome_arquivo": "13_03_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "13.03.07 A": {
+    "localizacao": "13.03.07 A",
+    "arquivo": "output\\inventario_por_local\\13_03_07_A.csv",
+    "nome_arquivo": "13_03_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.04.01 A": {
+    "localizacao": "13.04.01 A",
+    "arquivo": "output\\inventario_por_local\\13_04_01_A.csv",
+    "nome_arquivo": "13_04_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 88
+  },
+  "13.04.02 A": {
+    "localizacao": "13.04.02 A",
+    "arquivo": "output\\inventario_por_local\\13_04_02_A.csv",
+    "nome_arquivo": "13_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.04.03 A": {
+    "localizacao": "13.04.03 A",
+    "arquivo": "output\\inventario_por_local\\13_04_03_A.csv",
+    "nome_arquivo": "13_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.04.04 A": {
+    "localizacao": "13.04.04 A",
+    "arquivo": "output\\inventario_por_local\\13_04_04_A.csv",
+    "nome_arquivo": "13_04_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "13.04.05 A": {
+    "localizacao": "13.04.05 A",
+    "arquivo": "output\\inventario_por_local\\13_04_05_A.csv",
+    "nome_arquivo": "13_04_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 155
+  },
+  "13.04.06 A": {
+    "localizacao": "13.04.06 A",
+    "arquivo": "output\\inventario_por_local\\13_04_06_A.csv",
+    "nome_arquivo": "13_04_06_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 31
+  },
+  "13.04.07 B": {
+    "localizacao": "13.04.07 B",
+    "arquivo": "output\\inventario_por_local\\13_04_07_B.csv",
+    "nome_arquivo": "13_04_07_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "13.05.01 A": {
+    "localizacao": "13.05.01 A",
+    "arquivo": "output\\inventario_por_local\\13_05_01_A.csv",
+    "nome_arquivo": "13_05_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "13.05.02 A": {
+    "localizacao": "13.05.02 A",
+    "arquivo": "output\\inventario_por_local\\13_05_02_A.csv",
+    "nome_arquivo": "13_05_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "13.05.03 A": {
+    "localizacao": "13.05.03 A",
+    "arquivo": "output\\inventario_por_local\\13_05_03_A.csv",
+    "nome_arquivo": "13_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "13.05.04 A": {
+    "localizacao": "13.05.04 A",
+    "arquivo": "output\\inventario_por_local\\13_05_04_A.csv",
+    "nome_arquivo": "13_05_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "13.05.05 A": {
+    "localizacao": "13.05.05 A",
+    "arquivo": "output\\inventario_por_local\\13_05_05_A.csv",
+    "nome_arquivo": "13_05_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 18
+  },
+  "13.05.06 B": {
+    "localizacao": "13.05.06 B",
+    "arquivo": "output\\inventario_por_local\\13_05_06_B.csv",
+    "nome_arquivo": "13_05_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 22
+  },
+  "13.06.01 A": {
+    "localizacao": "13.06.01 A",
+    "arquivo": "output\\inventario_por_local\\13_06_01_A.csv",
+    "nome_arquivo": "13_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "13.06.02 A": {
+    "localizacao": "13.06.02 A",
+    "arquivo": "output\\inventario_por_local\\13_06_02_A.csv",
+    "nome_arquivo": "13_06_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 27
+  },
+  "13.06.03 A": {
+    "localizacao": "13.06.03 A",
+    "arquivo": "output\\inventario_por_local\\13_06_03_A.csv",
+    "nome_arquivo": "13_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "13.06.04 A": {
+    "localizacao": "13.06.04 A",
+    "arquivo": "output\\inventario_por_local\\13_06_04_A.csv",
+    "nome_arquivo": "13_06_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "13.06.05 A": {
+    "localizacao": "13.06.05 A",
+    "arquivo": "output\\inventario_por_local\\13_06_05_A.csv",
+    "nome_arquivo": "13_06_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.06.06 A": {
+    "localizacao": "13.06.06 A",
+    "arquivo": "output\\inventario_por_local\\13_06_06_A.csv",
+    "nome_arquivo": "13_06_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.06.07 A": {
+    "localizacao": "13.06.07 A",
+    "arquivo": "output\\inventario_por_local\\13_06_07_A.csv",
+    "nome_arquivo": "13_06_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "13.07.01 A": {
+    "localizacao": "13.07.01 A",
+    "arquivo": "output\\inventario_por_local\\13_07_01_A.csv",
+    "nome_arquivo": "13_07_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "13.07.02 A": {
+    "localizacao": "13.07.02 A",
+    "arquivo": "output\\inventario_por_local\\13_07_02_A.csv",
+    "nome_arquivo": "13_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "13.07.03 A": {
+    "localizacao": "13.07.03 A",
+    "arquivo": "output\\inventario_por_local\\13_07_03_A.csv",
+    "nome_arquivo": "13_07_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "13.07.03 B": {
+    "localizacao": "13.07.03 B",
+    "arquivo": "output\\inventario_por_local\\13_07_03_B.csv",
+    "nome_arquivo": "13_07_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.07.04 A": {
+    "localizacao": "13.07.04 A",
+    "arquivo": "output\\inventario_por_local\\13_07_04_A.csv",
+    "nome_arquivo": "13_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "13.07.04 B": {
+    "localizacao": "13.07.04 B",
+    "arquivo": "output\\inventario_por_local\\13_07_04_B.csv",
+    "nome_arquivo": "13_07_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.07.05 A": {
+    "localizacao": "13.07.05 A",
+    "arquivo": "output\\inventario_por_local\\13_07_05_A.csv",
+    "nome_arquivo": "13_07_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.07.05 B": {
+    "localizacao": "13.07.05 B",
+    "arquivo": "output\\inventario_por_local\\13_07_05_B.csv",
+    "nome_arquivo": "13_07_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 37
+  },
+  "13.07.07 A": {
+    "localizacao": "13.07.07 A",
+    "arquivo": "output\\inventario_por_local\\13_07_07_A.csv",
+    "nome_arquivo": "13_07_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "13.08.01 B": {
+    "localizacao": "13.08.01 B",
+    "arquivo": "output\\inventario_por_local\\13_08_01_B.csv",
+    "nome_arquivo": "13_08_01_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 24
+  },
+  "13.08.02 A": {
+    "localizacao": "13.08.02 A",
+    "arquivo": "output\\inventario_por_local\\13_08_02_A.csv",
+    "nome_arquivo": "13_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.08.03 A": {
+    "localizacao": "13.08.03 A",
+    "arquivo": "output\\inventario_por_local\\13_08_03_A.csv",
+    "nome_arquivo": "13_08_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 110
+  },
+  "13.08.05 A": {
+    "localizacao": "13.08.05 A",
+    "arquivo": "output\\inventario_por_local\\13_08_05_A.csv",
+    "nome_arquivo": "13_08_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 39
+  },
+  "13.08.06 A": {
+    "localizacao": "13.08.06 A",
+    "arquivo": "output\\inventario_por_local\\13_08_06_A.csv",
+    "nome_arquivo": "13_08_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "13.08.07 A": {
+    "localizacao": "13.08.07 A",
+    "arquivo": "output\\inventario_por_local\\13_08_07_A.csv",
+    "nome_arquivo": "13_08_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 34
+  },
+  "13.08.07 B": {
+    "localizacao": "13.08.07 B",
+    "arquivo": "output\\inventario_por_local\\13_08_07_B.csv",
+    "nome_arquivo": "13_08_07_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "13.09.02 A": {
+    "localizacao": "13.09.02 A",
+    "arquivo": "output\\inventario_por_local\\13_09_02_A.csv",
+    "nome_arquivo": "13_09_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "13.09.03 A": {
+    "localizacao": "13.09.03 A",
+    "arquivo": "output\\inventario_por_local\\13_09_03_A.csv",
+    "nome_arquivo": "13_09_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "13.09.03 B": {
+    "localizacao": "13.09.03 B",
+    "arquivo": "output\\inventario_por_local\\13_09_03_B.csv",
+    "nome_arquivo": "13_09_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "13.09.04 A": {
+    "localizacao": "13.09.04 A",
+    "arquivo": "output\\inventario_por_local\\13_09_04_A.csv",
+    "nome_arquivo": "13_09_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.09.05 A": {
+    "localizacao": "13.09.05 A",
+    "arquivo": "output\\inventario_por_local\\13_09_05_A.csv",
+    "nome_arquivo": "13_09_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 14
+  },
+  "13.10.01 A": {
+    "localizacao": "13.10.01 A",
+    "arquivo": "output\\inventario_por_local\\13_10_01_A.csv",
+    "nome_arquivo": "13_10_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 9
+  },
+  "13.10.02 A": {
+    "localizacao": "13.10.02 A",
+    "arquivo": "output\\inventario_por_local\\13_10_02_A.csv",
+    "nome_arquivo": "13_10_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.10.03 A": {
+    "localizacao": "13.10.03 A",
+    "arquivo": "output\\inventario_por_local\\13_10_03_A.csv",
+    "nome_arquivo": "13_10_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 57
+  },
+  "13.10.04 A": {
+    "localizacao": "13.10.04 A",
+    "arquivo": "output\\inventario_por_local\\13_10_04_A.csv",
+    "nome_arquivo": "13_10_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "13.10.05 A": {
+    "localizacao": "13.10.05 A",
+    "arquivo": "output\\inventario_por_local\\13_10_05_A.csv",
+    "nome_arquivo": "13_10_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "13.10.06 A": {
+    "localizacao": "13.10.06 A",
+    "arquivo": "output\\inventario_por_local\\13_10_06_A.csv",
+    "nome_arquivo": "13_10_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "13.11.01 A": {
+    "localizacao": "13.11.01 A",
+    "arquivo": "output\\inventario_por_local\\13_11_01_A.csv",
+    "nome_arquivo": "13_11_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 40
+  },
+  "13.11.02 A": {
+    "localizacao": "13.11.02 A",
+    "arquivo": "output\\inventario_por_local\\13_11_02_A.csv",
+    "nome_arquivo": "13_11_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "13.11.03 A": {
+    "localizacao": "13.11.03 A",
+    "arquivo": "output\\inventario_por_local\\13_11_03_A.csv",
+    "nome_arquivo": "13_11_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 31
+  },
+  "13.11.04 A": {
+    "localizacao": "13.11.04 A",
+    "arquivo": "output\\inventario_por_local\\13_11_04_A.csv",
+    "nome_arquivo": "13_11_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "13.11.05 A": {
+    "localizacao": "13.11.05 A",
+    "arquivo": "output\\inventario_por_local\\13_11_05_A.csv",
+    "nome_arquivo": "13_11_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 24
+  },
+  "13.11.06 A": {
+    "localizacao": "13.11.06 A",
+    "arquivo": "output\\inventario_por_local\\13_11_06_A.csv",
+    "nome_arquivo": "13_11_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 24
+  },
+  "13.11.07 A": {
+    "localizacao": "13.11.07 A",
+    "arquivo": "output\\inventario_por_local\\13_11_07_A.csv",
+    "nome_arquivo": "13_11_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 14
+  },
+  "14.01.01 A": {
+    "localizacao": "14.01.01 A",
+    "arquivo": "output\\inventario_por_local\\14_01_01_A.csv",
+    "nome_arquivo": "14_01_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "14.01.02 A": {
+    "localizacao": "14.01.02 A",
+    "arquivo": "output\\inventario_por_local\\14_01_02_A.csv",
+    "nome_arquivo": "14_01_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "14.01.03 A": {
+    "localizacao": "14.01.03 A",
+    "arquivo": "output\\inventario_por_local\\14_01_03_A.csv",
+    "nome_arquivo": "14_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "14.01.05 B": {
+    "localizacao": "14.01.05 B",
+    "arquivo": "output\\inventario_por_local\\14_01_05_B.csv",
+    "nome_arquivo": "14_01_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "14.03.01 A": {
+    "localizacao": "14.03.01 A",
+    "arquivo": "output\\inventario_por_local\\14_03_01_A.csv",
+    "nome_arquivo": "14_03_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 41
+  },
+  "14.03.02 A": {
+    "localizacao": "14.03.02 A",
+    "arquivo": "output\\inventario_por_local\\14_03_02_A.csv",
+    "nome_arquivo": "14_03_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "14.03.03 A": {
+    "localizacao": "14.03.03 A",
+    "arquivo": "output\\inventario_por_local\\14_03_03_A.csv",
+    "nome_arquivo": "14_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 52
+  },
+  "14.03.04 A": {
+    "localizacao": "14.03.04 A",
+    "arquivo": "output\\inventario_por_local\\14_03_04_A.csv",
+    "nome_arquivo": "14_03_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 24
+  },
+  "14.03.05 A": {
+    "localizacao": "14.03.05 A",
+    "arquivo": "output\\inventario_por_local\\14_03_05_A.csv",
+    "nome_arquivo": "14_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "14.03.06 A": {
+    "localizacao": "14.03.06 A",
+    "arquivo": "output\\inventario_por_local\\14_03_06_A.csv",
+    "nome_arquivo": "14_03_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 28
+  },
+  "14.04.01 A": {
+    "localizacao": "14.04.01 A",
+    "arquivo": "output\\inventario_por_local\\14_04_01_A.csv",
+    "nome_arquivo": "14_04_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "14.04.02 A": {
+    "localizacao": "14.04.02 A",
+    "arquivo": "output\\inventario_por_local\\14_04_02_A.csv",
+    "nome_arquivo": "14_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "14.04.02 B": {
+    "localizacao": "14.04.02 B",
+    "arquivo": "output\\inventario_por_local\\14_04_02_B.csv",
+    "nome_arquivo": "14_04_02_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "14.04.03 A": {
+    "localizacao": "14.04.03 A",
+    "arquivo": "output\\inventario_por_local\\14_04_03_A.csv",
+    "nome_arquivo": "14_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "14.04.04 A": {
+    "localizacao": "14.04.04 A",
+    "arquivo": "output\\inventario_por_local\\14_04_04_A.csv",
+    "nome_arquivo": "14_04_04_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 24
+  },
+  "14.04.05 A": {
+    "localizacao": "14.04.05 A",
+    "arquivo": "output\\inventario_por_local\\14_04_05_A.csv",
+    "nome_arquivo": "14_04_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "14.05.01 A": {
+    "localizacao": "14.05.01 A",
+    "arquivo": "output\\inventario_por_local\\14_05_01_A.csv",
+    "nome_arquivo": "14_05_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "14.05.02 A": {
+    "localizacao": "14.05.02 A",
+    "arquivo": "output\\inventario_por_local\\14_05_02_A.csv",
+    "nome_arquivo": "14_05_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 22
+  },
+  "14.05.03 A": {
+    "localizacao": "14.05.03 A",
+    "arquivo": "output\\inventario_por_local\\14_05_03_A.csv",
+    "nome_arquivo": "14_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "14.05.04 A": {
+    "localizacao": "14.05.04 A",
+    "arquivo": "output\\inventario_por_local\\14_05_04_A.csv",
+    "nome_arquivo": "14_05_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 43
+  },
+  "14.06.01 A": {
+    "localizacao": "14.06.01 A",
+    "arquivo": "output\\inventario_por_local\\14_06_01_A.csv",
+    "nome_arquivo": "14_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "14.06.02 A": {
+    "localizacao": "14.06.02 A",
+    "arquivo": "output\\inventario_por_local\\14_06_02_A.csv",
+    "nome_arquivo": "14_06_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "14.06.03 A": {
+    "localizacao": "14.06.03 A",
+    "arquivo": "output\\inventario_por_local\\14_06_03_A.csv",
+    "nome_arquivo": "14_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "14.06.04 A": {
+    "localizacao": "14.06.04 A",
+    "arquivo": "output\\inventario_por_local\\14_06_04_A.csv",
+    "nome_arquivo": "14_06_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 24
+  },
+  "14.06.05 A": {
+    "localizacao": "14.06.05 A",
+    "arquivo": "output\\inventario_por_local\\14_06_05_A.csv",
+    "nome_arquivo": "14_06_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 31
+  },
+  "14.06.06 A": {
+    "localizacao": "14.06.06 A",
+    "arquivo": "output\\inventario_por_local\\14_06_06_A.csv",
+    "nome_arquivo": "14_06_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 72
+  },
+  "14.07.01 A": {
+    "localizacao": "14.07.01 A",
+    "arquivo": "output\\inventario_por_local\\14_07_01_A.csv",
+    "nome_arquivo": "14_07_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "14.07.02 A": {
+    "localizacao": "14.07.02 A",
+    "arquivo": "output\\inventario_por_local\\14_07_02_A.csv",
+    "nome_arquivo": "14_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 82
+  },
+  "14.07.03 A": {
+    "localizacao": "14.07.03 A",
+    "arquivo": "output\\inventario_por_local\\14_07_03_A.csv",
+    "nome_arquivo": "14_07_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "14.07.04 A": {
+    "localizacao": "14.07.04 A",
+    "arquivo": "output\\inventario_por_local\\14_07_04_A.csv",
+    "nome_arquivo": "14_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "14.07.05 A": {
+    "localizacao": "14.07.05 A",
+    "arquivo": "output\\inventario_por_local\\14_07_05_A.csv",
+    "nome_arquivo": "14_07_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "14.07.06 A": {
+    "localizacao": "14.07.06 A",
+    "arquivo": "output\\inventario_por_local\\14_07_06_A.csv",
+    "nome_arquivo": "14_07_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "14.08.01 A": {
+    "localizacao": "14.08.01 A",
+    "arquivo": "output\\inventario_por_local\\14_08_01_A.csv",
+    "nome_arquivo": "14_08_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "14.08.02 A": {
+    "localizacao": "14.08.02 A",
+    "arquivo": "output\\inventario_por_local\\14_08_02_A.csv",
+    "nome_arquivo": "14_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 344
+  },
+  "14.08.03 A": {
+    "localizacao": "14.08.03 A",
+    "arquivo": "output\\inventario_por_local\\14_08_03_A.csv",
+    "nome_arquivo": "14_08_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "14.08.04 A": {
+    "localizacao": "14.08.04 A",
+    "arquivo": "output\\inventario_por_local\\14_08_04_A.csv",
+    "nome_arquivo": "14_08_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "14.08.06 A": {
+    "localizacao": "14.08.06 A",
+    "arquivo": "output\\inventario_por_local\\14_08_06_A.csv",
+    "nome_arquivo": "14_08_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "14.09.01 A": {
+    "localizacao": "14.09.01 A",
+    "arquivo": "output\\inventario_por_local\\14_09_01_A.csv",
+    "nome_arquivo": "14_09_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "14.09.02 A": {
+    "localizacao": "14.09.02 A",
+    "arquivo": "output\\inventario_por_local\\14_09_02_A.csv",
+    "nome_arquivo": "14_09_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "14.09.03 A": {
+    "localizacao": "14.09.03 A",
+    "arquivo": "output\\inventario_por_local\\14_09_03_A.csv",
+    "nome_arquivo": "14_09_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "14.09.04 A": {
+    "localizacao": "14.09.04 A",
+    "arquivo": "output\\inventario_por_local\\14_09_04_A.csv",
+    "nome_arquivo": "14_09_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "14.09.05 B": {
+    "localizacao": "14.09.05 B",
+    "arquivo": "output\\inventario_por_local\\14_09_05_B.csv",
+    "nome_arquivo": "14_09_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "14.09.06 A": {
+    "localizacao": "14.09.06 A",
+    "arquivo": "output\\inventario_por_local\\14_09_06_A.csv",
+    "nome_arquivo": "14_09_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 30
+  },
+  "14.09.07 A": {
+    "localizacao": "14.09.07 A",
+    "arquivo": "output\\inventario_por_local\\14_09_07_A.csv",
+    "nome_arquivo": "14_09_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "14.10.01 A": {
+    "localizacao": "14.10.01 A",
+    "arquivo": "output\\inventario_por_local\\14_10_01_A.csv",
+    "nome_arquivo": "14_10_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 562
+  },
+  "14.10.02 A": {
+    "localizacao": "14.10.02 A",
+    "arquivo": "output\\inventario_por_local\\14_10_02_A.csv",
+    "nome_arquivo": "14_10_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 52
+  },
+  "14.10.03 A": {
+    "localizacao": "14.10.03 A",
+    "arquivo": "output\\inventario_por_local\\14_10_03_A.csv",
+    "nome_arquivo": "14_10_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 28
+  },
+  "14.10.04 A": {
+    "localizacao": "14.10.04 A",
+    "arquivo": "output\\inventario_por_local\\14_10_04_A.csv",
+    "nome_arquivo": "14_10_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 130
+  },
+  "14.10.05 A": {
+    "localizacao": "14.10.05 A",
+    "arquivo": "output\\inventario_por_local\\14_10_05_A.csv",
+    "nome_arquivo": "14_10_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 17
+  },
+  "14.10.06 A": {
+    "localizacao": "14.10.06 A",
+    "arquivo": "output\\inventario_por_local\\14_10_06_A.csv",
+    "nome_arquivo": "14_10_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 44
+  },
+  "14.10.07 A": {
+    "localizacao": "14.10.07 A",
+    "arquivo": "output\\inventario_por_local\\14_10_07_A.csv",
+    "nome_arquivo": "14_10_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "14.11.01 A": {
+    "localizacao": "14.11.01 A",
+    "arquivo": "output\\inventario_por_local\\14_11_01_A.csv",
+    "nome_arquivo": "14_11_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 268
+  },
+  "14.11.02 A": {
+    "localizacao": "14.11.02 A",
+    "arquivo": "output\\inventario_por_local\\14_11_02_A.csv",
+    "nome_arquivo": "14_11_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 274
+  },
+  "14.11.03 A": {
+    "localizacao": "14.11.03 A",
+    "arquivo": "output\\inventario_por_local\\14_11_03_A.csv",
+    "nome_arquivo": "14_11_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 296
+  },
+  "14.11.04 A": {
+    "localizacao": "14.11.04 A",
+    "arquivo": "output\\inventario_por_local\\14_11_04_A.csv",
+    "nome_arquivo": "14_11_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 94
+  },
+  "14.11.05 A": {
+    "localizacao": "14.11.05 A",
+    "arquivo": "output\\inventario_por_local\\14_11_05_A.csv",
+    "nome_arquivo": "14_11_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 105
+  },
+  "14.11.07 A": {
+    "localizacao": "14.11.07 A",
+    "arquivo": "output\\inventario_por_local\\14_11_07_A.csv",
+    "nome_arquivo": "14_11_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 33
+  },
+  "15.01.01 A": {
+    "localizacao": "15.01.01 A",
+    "arquivo": "output\\inventario_por_local\\15_01_01_A.csv",
+    "nome_arquivo": "15_01_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.01.02 A": {
+    "localizacao": "15.01.02 A",
+    "arquivo": "output\\inventario_por_local\\15_01_02_A.csv",
+    "nome_arquivo": "15_01_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 143
+  },
+  "15.01.03 A": {
+    "localizacao": "15.01.03 A",
+    "arquivo": "output\\inventario_por_local\\15_01_03_A.csv",
+    "nome_arquivo": "15_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 35
+  },
+  "15.01.04 A": {
+    "localizacao": "15.01.04 A",
+    "arquivo": "output\\inventario_por_local\\15_01_04_A.csv",
+    "nome_arquivo": "15_01_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 35
+  },
+  "15.01.05 A": {
+    "localizacao": "15.01.05 A",
+    "arquivo": "output\\inventario_por_local\\15_01_05_A.csv",
+    "nome_arquivo": "15_01_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "15.01.06 A": {
+    "localizacao": "15.01.06 A",
+    "arquivo": "output\\inventario_por_local\\15_01_06_A.csv",
+    "nome_arquivo": "15_01_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.01.06 B": {
+    "localizacao": "15.01.06 B",
+    "arquivo": "output\\inventario_por_local\\15_01_06_B.csv",
+    "nome_arquivo": "15_01_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "15.01.07 B": {
+    "localizacao": "15.01.07 B",
+    "arquivo": "output\\inventario_por_local\\15_01_07_B.csv",
+    "nome_arquivo": "15_01_07_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.02.02 A": {
+    "localizacao": "15.02.02 A",
+    "arquivo": "output\\inventario_por_local\\15_02_02_A.csv",
+    "nome_arquivo": "15_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "15.02.03 A": {
+    "localizacao": "15.02.03 A",
+    "arquivo": "output\\inventario_por_local\\15_02_03_A.csv",
+    "nome_arquivo": "15_02_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.02.04 A": {
+    "localizacao": "15.02.04 A",
+    "arquivo": "output\\inventario_por_local\\15_02_04_A.csv",
+    "nome_arquivo": "15_02_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.02.04 B": {
+    "localizacao": "15.02.04 B",
+    "arquivo": "output\\inventario_por_local\\15_02_04_B.csv",
+    "nome_arquivo": "15_02_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.02.05 A": {
+    "localizacao": "15.02.05 A",
+    "arquivo": "output\\inventario_por_local\\15_02_05_A.csv",
+    "nome_arquivo": "15_02_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 47
+  },
+  "15.02.06 A": {
+    "localizacao": "15.02.06 A",
+    "arquivo": "output\\inventario_por_local\\15_02_06_A.csv",
+    "nome_arquivo": "15_02_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "15.02.07 A": {
+    "localizacao": "15.02.07 A",
+    "arquivo": "output\\inventario_por_local\\15_02_07_A.csv",
+    "nome_arquivo": "15_02_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.02.07 B": {
+    "localizacao": "15.02.07 B",
+    "arquivo": "output\\inventario_por_local\\15_02_07_B.csv",
+    "nome_arquivo": "15_02_07_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 18
+  },
+  "15.03.01 A": {
+    "localizacao": "15.03.01 A",
+    "arquivo": "output\\inventario_por_local\\15_03_01_A.csv",
+    "nome_arquivo": "15_03_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.03.02 A": {
+    "localizacao": "15.03.02 A",
+    "arquivo": "output\\inventario_por_local\\15_03_02_A.csv",
+    "nome_arquivo": "15_03_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.03.03 A": {
+    "localizacao": "15.03.03 A",
+    "arquivo": "output\\inventario_por_local\\15_03_03_A.csv",
+    "nome_arquivo": "15_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.03.04 A": {
+    "localizacao": "15.03.04 A",
+    "arquivo": "output\\inventario_por_local\\15_03_04_A.csv",
+    "nome_arquivo": "15_03_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.03.04 B": {
+    "localizacao": "15.03.04 B",
+    "arquivo": "output\\inventario_por_local\\15_03_04_B.csv",
+    "nome_arquivo": "15_03_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.03.05 A": {
+    "localizacao": "15.03.05 A",
+    "arquivo": "output\\inventario_por_local\\15_03_05_A.csv",
+    "nome_arquivo": "15_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "15.04.01 A": {
+    "localizacao": "15.04.01 A",
+    "arquivo": "output\\inventario_por_local\\15_04_01_A.csv",
+    "nome_arquivo": "15_04_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "15.04.02 A": {
+    "localizacao": "15.04.02 A",
+    "arquivo": "output\\inventario_por_local\\15_04_02_A.csv",
+    "nome_arquivo": "15_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "15.04.03 A": {
+    "localizacao": "15.04.03 A",
+    "arquivo": "output\\inventario_por_local\\15_04_03_A.csv",
+    "nome_arquivo": "15_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "15.04.04 A": {
+    "localizacao": "15.04.04 A",
+    "arquivo": "output\\inventario_por_local\\15_04_04_A.csv",
+    "nome_arquivo": "15_04_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 19
+  },
+  "15.04.05 A": {
+    "localizacao": "15.04.05 A",
+    "arquivo": "output\\inventario_por_local\\15_04_05_A.csv",
+    "nome_arquivo": "15_04_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 31
+  },
+  "15.04.06 A": {
+    "localizacao": "15.04.06 A",
+    "arquivo": "output\\inventario_por_local\\15_04_06_A.csv",
+    "nome_arquivo": "15_04_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 29
+  },
+  "15.04.07 A": {
+    "localizacao": "15.04.07 A",
+    "arquivo": "output\\inventario_por_local\\15_04_07_A.csv",
+    "nome_arquivo": "15_04_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 29
+  },
+  "15.05.01 A": {
+    "localizacao": "15.05.01 A",
+    "arquivo": "output\\inventario_por_local\\15_05_01_A.csv",
+    "nome_arquivo": "15_05_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "15.05.02 A": {
+    "localizacao": "15.05.02 A",
+    "arquivo": "output\\inventario_por_local\\15_05_02_A.csv",
+    "nome_arquivo": "15_05_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "15.05.03 A": {
+    "localizacao": "15.05.03 A",
+    "arquivo": "output\\inventario_por_local\\15_05_03_A.csv",
+    "nome_arquivo": "15_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "15.05.04 A": {
+    "localizacao": "15.05.04 A",
+    "arquivo": "output\\inventario_por_local\\15_05_04_A.csv",
+    "nome_arquivo": "15_05_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "15.05.05 A": {
+    "localizacao": "15.05.05 A",
+    "arquivo": "output\\inventario_por_local\\15_05_05_A.csv",
+    "nome_arquivo": "15_05_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 17
+  },
+  "15.05.06 A": {
+    "localizacao": "15.05.06 A",
+    "arquivo": "output\\inventario_por_local\\15_05_06_A.csv",
+    "nome_arquivo": "15_05_06_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 7
+  },
+  "15.05.07 A": {
+    "localizacao": "15.05.07 A",
+    "arquivo": "output\\inventario_por_local\\15_05_07_A.csv",
+    "nome_arquivo": "15_05_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "15.06.01 A": {
+    "localizacao": "15.06.01 A",
+    "arquivo": "output\\inventario_por_local\\15_06_01_A.csv",
+    "nome_arquivo": "15_06_01_A.csv",
+    "total_itens": 3,
+    "estoque_sistema_total": 6
+  },
+  "15.06.03 B": {
+    "localizacao": "15.06.03 B",
+    "arquivo": "output\\inventario_por_local\\15_06_03_B.csv",
+    "nome_arquivo": "15_06_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.06.04 B": {
+    "localizacao": "15.06.04 B",
+    "arquivo": "output\\inventario_por_local\\15_06_04_B.csv",
+    "nome_arquivo": "15_06_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.06.05 A": {
+    "localizacao": "15.06.05 A",
+    "arquivo": "output\\inventario_por_local\\15_06_05_A.csv",
+    "nome_arquivo": "15_06_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "15.06.06 B": {
+    "localizacao": "15.06.06 B",
+    "arquivo": "output\\inventario_por_local\\15_06_06_B.csv",
+    "nome_arquivo": "15_06_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "15.06.07 A": {
+    "localizacao": "15.06.07 A",
+    "arquivo": "output\\inventario_por_local\\15_06_07_A.csv",
+    "nome_arquivo": "15_06_07_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 6
+  },
+  "15.07.03 A": {
+    "localizacao": "15.07.03 A",
+    "arquivo": "output\\inventario_por_local\\15_07_03_A.csv",
+    "nome_arquivo": "15_07_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "15.07.04 A": {
+    "localizacao": "15.07.04 A",
+    "arquivo": "output\\inventario_por_local\\15_07_04_A.csv",
+    "nome_arquivo": "15_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.07.05 A": {
+    "localizacao": "15.07.05 A",
+    "arquivo": "output\\inventario_por_local\\15_07_05_A.csv",
+    "nome_arquivo": "15_07_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "15.07.06 A": {
+    "localizacao": "15.07.06 A",
+    "arquivo": "output\\inventario_por_local\\15_07_06_A.csv",
+    "nome_arquivo": "15_07_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.07.07 A": {
+    "localizacao": "15.07.07 A",
+    "arquivo": "output\\inventario_por_local\\15_07_07_A.csv",
+    "nome_arquivo": "15_07_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "15.07.07 B": {
+    "localizacao": "15.07.07 B",
+    "arquivo": "output\\inventario_por_local\\15_07_07_B.csv",
+    "nome_arquivo": "15_07_07_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "15.08.01 A": {
+    "localizacao": "15.08.01 A",
+    "arquivo": "output\\inventario_por_local\\15_08_01_A.csv",
+    "nome_arquivo": "15_08_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.08.02 A": {
+    "localizacao": "15.08.02 A",
+    "arquivo": "output\\inventario_por_local\\15_08_02_A.csv",
+    "nome_arquivo": "15_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 47
+  },
+  "15.08.03 A": {
+    "localizacao": "15.08.03 A",
+    "arquivo": "output\\inventario_por_local\\15_08_03_A.csv",
+    "nome_arquivo": "15_08_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 219
+  },
+  "15.08.04 A": {
+    "localizacao": "15.08.04 A",
+    "arquivo": "output\\inventario_por_local\\15_08_04_A.csv",
+    "nome_arquivo": "15_08_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "15.08.05 B": {
+    "localizacao": "15.08.05 B",
+    "arquivo": "output\\inventario_por_local\\15_08_05_B.csv",
+    "nome_arquivo": "15_08_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.08.07 B": {
+    "localizacao": "15.08.07 B",
+    "arquivo": "output\\inventario_por_local\\15_08_07_B.csv",
+    "nome_arquivo": "15_08_07_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.09.01 A": {
+    "localizacao": "15.09.01 A",
+    "arquivo": "output\\inventario_por_local\\15_09_01_A.csv",
+    "nome_arquivo": "15_09_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 37
+  },
+  "15.09.02 A": {
+    "localizacao": "15.09.02 A",
+    "arquivo": "output\\inventario_por_local\\15_09_02_A.csv",
+    "nome_arquivo": "15_09_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 53
+  },
+  "15.09.03 A": {
+    "localizacao": "15.09.03 A",
+    "arquivo": "output\\inventario_por_local\\15_09_03_A.csv",
+    "nome_arquivo": "15_09_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "15.09.04 A": {
+    "localizacao": "15.09.04 A",
+    "arquivo": "output\\inventario_por_local\\15_09_04_A.csv",
+    "nome_arquivo": "15_09_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.09.05 A": {
+    "localizacao": "15.09.05 A",
+    "arquivo": "output\\inventario_por_local\\15_09_05_A.csv",
+    "nome_arquivo": "15_09_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.09.06 A": {
+    "localizacao": "15.09.06 A",
+    "arquivo": "output\\inventario_por_local\\15_09_06_A.csv",
+    "nome_arquivo": "15_09_06_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 1
+  },
+  "15.09.07 B": {
+    "localizacao": "15.09.07 B",
+    "arquivo": "output\\inventario_por_local\\15_09_07_B.csv",
+    "nome_arquivo": "15_09_07_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "15.10.01 A": {
+    "localizacao": "15.10.01 A",
+    "arquivo": "output\\inventario_por_local\\15_10_01_A.csv",
+    "nome_arquivo": "15_10_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "15.10.02 A": {
+    "localizacao": "15.10.02 A",
+    "arquivo": "output\\inventario_por_local\\15_10_02_A.csv",
+    "nome_arquivo": "15_10_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.10.03 A": {
+    "localizacao": "15.10.03 A",
+    "arquivo": "output\\inventario_por_local\\15_10_03_A.csv",
+    "nome_arquivo": "15_10_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "15.10.04 A": {
+    "localizacao": "15.10.04 A",
+    "arquivo": "output\\inventario_por_local\\15_10_04_A.csv",
+    "nome_arquivo": "15_10_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "15.10.05 A": {
+    "localizacao": "15.10.05 A",
+    "arquivo": "output\\inventario_por_local\\15_10_05_A.csv",
+    "nome_arquivo": "15_10_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "15.10.06 A": {
+    "localizacao": "15.10.06 A",
+    "arquivo": "output\\inventario_por_local\\15_10_06_A.csv",
+    "nome_arquivo": "15_10_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.10.07 A": {
+    "localizacao": "15.10.07 A",
+    "arquivo": "output\\inventario_por_local\\15_10_07_A.csv",
+    "nome_arquivo": "15_10_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.11.01 A": {
+    "localizacao": "15.11.01 A",
+    "arquivo": "output\\inventario_por_local\\15_11_01_A.csv",
+    "nome_arquivo": "15_11_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.11.02 A": {
+    "localizacao": "15.11.02 A",
+    "arquivo": "output\\inventario_por_local\\15_11_02_A.csv",
+    "nome_arquivo": "15_11_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.11.03 A": {
+    "localizacao": "15.11.03 A",
+    "arquivo": "output\\inventario_por_local\\15_11_03_A.csv",
+    "nome_arquivo": "15_11_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "15.11.04 A": {
+    "localizacao": "15.11.04 A",
+    "arquivo": "output\\inventario_por_local\\15_11_04_A.csv",
+    "nome_arquivo": "15_11_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "15.11.05 A": {
+    "localizacao": "15.11.05 A",
+    "arquivo": "output\\inventario_por_local\\15_11_05_A.csv",
+    "nome_arquivo": "15_11_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 54
+  },
+  "15.11.06 A": {
+    "localizacao": "15.11.06 A",
+    "arquivo": "output\\inventario_por_local\\15_11_06_A.csv",
+    "nome_arquivo": "15_11_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.01.01 A": {
+    "localizacao": "16.01.01 A",
+    "arquivo": "output\\inventario_por_local\\16_01_01_A.csv",
+    "nome_arquivo": "16_01_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "16.01.02 A": {
+    "localizacao": "16.01.02 A",
+    "arquivo": "output\\inventario_por_local\\16_01_02_A.csv",
+    "nome_arquivo": "16_01_02_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 1
+  },
+  "16.01.03 A": {
+    "localizacao": "16.01.03 A",
+    "arquivo": "output\\inventario_por_local\\16_01_03_A.csv",
+    "nome_arquivo": "16_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "16.01.04 A": {
+    "localizacao": "16.01.04 A",
+    "arquivo": "output\\inventario_por_local\\16_01_04_A.csv",
+    "nome_arquivo": "16_01_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.01.05 B": {
+    "localizacao": "16.01.05 B",
+    "arquivo": "output\\inventario_por_local\\16_01_05_B.csv",
+    "nome_arquivo": "16_01_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "16.01.06": {
+    "localizacao": "16.01.06",
+    "arquivo": "output\\inventario_por_local\\16_01_06.csv",
+    "nome_arquivo": "16_01_06.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.01.06 A": {
+    "localizacao": "16.01.06 A",
+    "arquivo": "output\\inventario_por_local\\16_01_06_A.csv",
+    "nome_arquivo": "16_01_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "16.01.07 A": {
+    "localizacao": "16.01.07 A",
+    "arquivo": "output\\inventario_por_local\\16_01_07_A.csv",
+    "nome_arquivo": "16_01_07_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 1
+  },
+  "16.02.01 A": {
+    "localizacao": "16.02.01 A",
+    "arquivo": "output\\inventario_por_local\\16_02_01_A.csv",
+    "nome_arquivo": "16_02_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 1
+  },
+  "16.02.02 A": {
+    "localizacao": "16.02.02 A",
+    "arquivo": "output\\inventario_por_local\\16_02_02_A.csv",
+    "nome_arquivo": "16_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.02.03 A": {
+    "localizacao": "16.02.03 A",
+    "arquivo": "output\\inventario_por_local\\16_02_03_A.csv",
+    "nome_arquivo": "16_02_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "16.02.04 A": {
+    "localizacao": "16.02.04 A",
+    "arquivo": "output\\inventario_por_local\\16_02_04_A.csv",
+    "nome_arquivo": "16_02_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "16.02.05 A": {
+    "localizacao": "16.02.05 A",
+    "arquivo": "output\\inventario_por_local\\16_02_05_A.csv",
+    "nome_arquivo": "16_02_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "16.02.06 B": {
+    "localizacao": "16.02.06 B",
+    "arquivo": "output\\inventario_por_local\\16_02_06_B.csv",
+    "nome_arquivo": "16_02_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.02.07 A": {
+    "localizacao": "16.02.07 A",
+    "arquivo": "output\\inventario_por_local\\16_02_07_A.csv",
+    "nome_arquivo": "16_02_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.03.01 A": {
+    "localizacao": "16.03.01 A",
+    "arquivo": "output\\inventario_por_local\\16_03_01_A.csv",
+    "nome_arquivo": "16_03_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "16.03.02 A": {
+    "localizacao": "16.03.02 A",
+    "arquivo": "output\\inventario_por_local\\16_03_02_A.csv",
+    "nome_arquivo": "16_03_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 41
+  },
+  "16.03.03 A": {
+    "localizacao": "16.03.03 A",
+    "arquivo": "output\\inventario_por_local\\16_03_03_A.csv",
+    "nome_arquivo": "16_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 32
+  },
+  "16.03.04 A": {
+    "localizacao": "16.03.04 A",
+    "arquivo": "output\\inventario_por_local\\16_03_04_A.csv",
+    "nome_arquivo": "16_03_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "16.03.05 A": {
+    "localizacao": "16.03.05 A",
+    "arquivo": "output\\inventario_por_local\\16_03_05_A.csv",
+    "nome_arquivo": "16_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "16.03.06 A": {
+    "localizacao": "16.03.06 A",
+    "arquivo": "output\\inventario_por_local\\16_03_06_A.csv",
+    "nome_arquivo": "16_03_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "16.03.06 B": {
+    "localizacao": "16.03.06 B",
+    "arquivo": "output\\inventario_por_local\\16_03_06_B.csv",
+    "nome_arquivo": "16_03_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.04.01 A": {
+    "localizacao": "16.04.01 A",
+    "arquivo": "output\\inventario_por_local\\16_04_01_A.csv",
+    "nome_arquivo": "16_04_01_A.csv",
+    "total_itens": 3,
+    "estoque_sistema_total": 15
+  },
+  "16.04.02 A": {
+    "localizacao": "16.04.02 A",
+    "arquivo": "output\\inventario_por_local\\16_04_02_A.csv",
+    "nome_arquivo": "16_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 90
+  },
+  "16.04.03 A": {
+    "localizacao": "16.04.03 A",
+    "arquivo": "output\\inventario_por_local\\16_04_03_A.csv",
+    "nome_arquivo": "16_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 34
+  },
+  "16.04.04 A": {
+    "localizacao": "16.04.04 A",
+    "arquivo": "output\\inventario_por_local\\16_04_04_A.csv",
+    "nome_arquivo": "16_04_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "16.04.05 A": {
+    "localizacao": "16.04.05 A",
+    "arquivo": "output\\inventario_por_local\\16_04_05_A.csv",
+    "nome_arquivo": "16_04_05_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 7
+  },
+  "16.04.06 B": {
+    "localizacao": "16.04.06 B",
+    "arquivo": "output\\inventario_por_local\\16_04_06_B.csv",
+    "nome_arquivo": "16_04_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "16.04.07 A": {
+    "localizacao": "16.04.07 A",
+    "arquivo": "output\\inventario_por_local\\16_04_07_A.csv",
+    "nome_arquivo": "16_04_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 29
+  },
+  "16.05.01 A": {
+    "localizacao": "16.05.01 A",
+    "arquivo": "output\\inventario_por_local\\16_05_01_A.csv",
+    "nome_arquivo": "16_05_01_A.csv",
+    "total_itens": 3,
+    "estoque_sistema_total": 0
+  },
+  "16.05.02 A": {
+    "localizacao": "16.05.02 A",
+    "arquivo": "output\\inventario_por_local\\16_05_02_A.csv",
+    "nome_arquivo": "16_05_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 29
+  },
+  "16.05.03 A": {
+    "localizacao": "16.05.03 A",
+    "arquivo": "output\\inventario_por_local\\16_05_03_A.csv",
+    "nome_arquivo": "16_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "16.05.04 A": {
+    "localizacao": "16.05.04 A",
+    "arquivo": "output\\inventario_por_local\\16_05_04_A.csv",
+    "nome_arquivo": "16_05_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 23
+  },
+  "16.05.05 A": {
+    "localizacao": "16.05.05 A",
+    "arquivo": "output\\inventario_por_local\\16_05_05_A.csv",
+    "nome_arquivo": "16_05_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "16.05.06 A": {
+    "localizacao": "16.05.06 A",
+    "arquivo": "output\\inventario_por_local\\16_05_06_A.csv",
+    "nome_arquivo": "16_05_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "16.05.07 A": {
+    "localizacao": "16.05.07 A",
+    "arquivo": "output\\inventario_por_local\\16_05_07_A.csv",
+    "nome_arquivo": "16_05_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "16.06.01 A": {
+    "localizacao": "16.06.01 A",
+    "arquivo": "output\\inventario_por_local\\16_06_01_A.csv",
+    "nome_arquivo": "16_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.06.02 A": {
+    "localizacao": "16.06.02 A",
+    "arquivo": "output\\inventario_por_local\\16_06_02_A.csv",
+    "nome_arquivo": "16_06_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.06.03 A": {
+    "localizacao": "16.06.03 A",
+    "arquivo": "output\\inventario_por_local\\16_06_03_A.csv",
+    "nome_arquivo": "16_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.06.04 A": {
+    "localizacao": "16.06.04 A",
+    "arquivo": "output\\inventario_por_local\\16_06_04_A.csv",
+    "nome_arquivo": "16_06_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "16.06.06 A": {
+    "localizacao": "16.06.06 A",
+    "arquivo": "output\\inventario_por_local\\16_06_06_A.csv",
+    "nome_arquivo": "16_06_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 14
+  },
+  "16.06.07 A": {
+    "localizacao": "16.06.07 A",
+    "arquivo": "output\\inventario_por_local\\16_06_07_A.csv",
+    "nome_arquivo": "16_06_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.07.01 A": {
+    "localizacao": "16.07.01 A",
+    "arquivo": "output\\inventario_por_local\\16_07_01_A.csv",
+    "nome_arquivo": "16_07_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 14
+  },
+  "16.07.02 A": {
+    "localizacao": "16.07.02 A",
+    "arquivo": "output\\inventario_por_local\\16_07_02_A.csv",
+    "nome_arquivo": "16_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "16.07.03 A": {
+    "localizacao": "16.07.03 A",
+    "arquivo": "output\\inventario_por_local\\16_07_03_A.csv",
+    "nome_arquivo": "16_07_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.07.05 A": {
+    "localizacao": "16.07.05 A",
+    "arquivo": "output\\inventario_por_local\\16_07_05_A.csv",
+    "nome_arquivo": "16_07_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "16.08.01 A": {
+    "localizacao": "16.08.01 A",
+    "arquivo": "output\\inventario_por_local\\16_08_01_A.csv",
+    "nome_arquivo": "16_08_01_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 4
+  },
+  "16.08.02 A": {
+    "localizacao": "16.08.02 A",
+    "arquivo": "output\\inventario_por_local\\16_08_02_A.csv",
+    "nome_arquivo": "16_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.08.03 A": {
+    "localizacao": "16.08.03 A",
+    "arquivo": "output\\inventario_por_local\\16_08_03_A.csv",
+    "nome_arquivo": "16_08_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 56
+  },
+  "16.08.04 A": {
+    "localizacao": "16.08.04 A",
+    "arquivo": "output\\inventario_por_local\\16_08_04_A.csv",
+    "nome_arquivo": "16_08_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "16.08.05 A": {
+    "localizacao": "16.08.05 A",
+    "arquivo": "output\\inventario_por_local\\16_08_05_A.csv",
+    "nome_arquivo": "16_08_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "16.08.06 A": {
+    "localizacao": "16.08.06 A",
+    "arquivo": "output\\inventario_por_local\\16_08_06_A.csv",
+    "nome_arquivo": "16_08_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "16.08.07 A": {
+    "localizacao": "16.08.07 A",
+    "arquivo": "output\\inventario_por_local\\16_08_07_A.csv",
+    "nome_arquivo": "16_08_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.09.01 A": {
+    "localizacao": "16.09.01 A",
+    "arquivo": "output\\inventario_por_local\\16_09_01_A.csv",
+    "nome_arquivo": "16_09_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 66
+  },
+  "16.09.02 A": {
+    "localizacao": "16.09.02 A",
+    "arquivo": "output\\inventario_por_local\\16_09_02_A.csv",
+    "nome_arquivo": "16_09_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.09.03 A": {
+    "localizacao": "16.09.03 A",
+    "arquivo": "output\\inventario_por_local\\16_09_03_A.csv",
+    "nome_arquivo": "16_09_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "16.09.04 A": {
+    "localizacao": "16.09.04 A",
+    "arquivo": "output\\inventario_por_local\\16_09_04_A.csv",
+    "nome_arquivo": "16_09_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "16.09.05 A": {
+    "localizacao": "16.09.05 A",
+    "arquivo": "output\\inventario_por_local\\16_09_05_A.csv",
+    "nome_arquivo": "16_09_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "16.09.07 A": {
+    "localizacao": "16.09.07 A",
+    "arquivo": "output\\inventario_por_local\\16_09_07_A.csv",
+    "nome_arquivo": "16_09_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "16.10.01 A": {
+    "localizacao": "16.10.01 A",
+    "arquivo": "output\\inventario_por_local\\16_10_01_A.csv",
+    "nome_arquivo": "16_10_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 215
+  },
+  "16.10.02 A": {
+    "localizacao": "16.10.02 A",
+    "arquivo": "output\\inventario_por_local\\16_10_02_A.csv",
+    "nome_arquivo": "16_10_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 45
+  },
+  "16.10.03 A": {
+    "localizacao": "16.10.03 A",
+    "arquivo": "output\\inventario_por_local\\16_10_03_A.csv",
+    "nome_arquivo": "16_10_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 76
+  },
+  "16.10.04 A": {
+    "localizacao": "16.10.04 A",
+    "arquivo": "output\\inventario_por_local\\16_10_04_A.csv",
+    "nome_arquivo": "16_10_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "16.10.04 B": {
+    "localizacao": "16.10.04 B",
+    "arquivo": "output\\inventario_por_local\\16_10_04_B.csv",
+    "nome_arquivo": "16_10_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 27
+  },
+  "16.10.05 A": {
+    "localizacao": "16.10.05 A",
+    "arquivo": "output\\inventario_por_local\\16_10_05_A.csv",
+    "nome_arquivo": "16_10_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "16.10.05 B": {
+    "localizacao": "16.10.05 B",
+    "arquivo": "output\\inventario_por_local\\16_10_05_B.csv",
+    "nome_arquivo": "16_10_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.10.06 A": {
+    "localizacao": "16.10.06 A",
+    "arquivo": "output\\inventario_por_local\\16_10_06_A.csv",
+    "nome_arquivo": "16_10_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "16.11.01 A": {
+    "localizacao": "16.11.01 A",
+    "arquivo": "output\\inventario_por_local\\16_11_01_A.csv",
+    "nome_arquivo": "16_11_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 200
+  },
+  "16.11.02 A": {
+    "localizacao": "16.11.02 A",
+    "arquivo": "output\\inventario_por_local\\16_11_02_A.csv",
+    "nome_arquivo": "16_11_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 90
+  },
+  "16.11.03 A": {
+    "localizacao": "16.11.03 A",
+    "arquivo": "output\\inventario_por_local\\16_11_03_A.csv",
+    "nome_arquivo": "16_11_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 154
+  },
+  "16.11.04 A": {
+    "localizacao": "16.11.04 A",
+    "arquivo": "output\\inventario_por_local\\16_11_04_A.csv",
+    "nome_arquivo": "16_11_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 101
+  },
+  "17.01.01 A": {
+    "localizacao": "17.01.01 A",
+    "arquivo": "output\\inventario_por_local\\17_01_01_A.csv",
+    "nome_arquivo": "17_01_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 621
+  },
+  "17.01.02 A": {
+    "localizacao": "17.01.02 A",
+    "arquivo": "output\\inventario_por_local\\17_01_02_A.csv",
+    "nome_arquivo": "17_01_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 93
+  },
+  "17.01.03 A": {
+    "localizacao": "17.01.03 A",
+    "arquivo": "output\\inventario_por_local\\17_01_03_A.csv",
+    "nome_arquivo": "17_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 444
+  },
+  "17.02.01 A": {
+    "localizacao": "17.02.01 A",
+    "arquivo": "output\\inventario_por_local\\17_02_01_A.csv",
+    "nome_arquivo": "17_02_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 73
+  },
+  "17.02.02 A": {
+    "localizacao": "17.02.02 A",
+    "arquivo": "output\\inventario_por_local\\17_02_02_A.csv",
+    "nome_arquivo": "17_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 76
+  },
+  "17.02.03 A": {
+    "localizacao": "17.02.03 A",
+    "arquivo": "output\\inventario_por_local\\17_02_03_A.csv",
+    "nome_arquivo": "17_02_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 30
+  },
+  "17.02.04 A": {
+    "localizacao": "17.02.04 A",
+    "arquivo": "output\\inventario_por_local\\17_02_04_A.csv",
+    "nome_arquivo": "17_02_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 25
+  },
+  "17.02.05 A": {
+    "localizacao": "17.02.05 A",
+    "arquivo": "output\\inventario_por_local\\17_02_05_A.csv",
+    "nome_arquivo": "17_02_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "17.02.06 A": {
+    "localizacao": "17.02.06 A",
+    "arquivo": "output\\inventario_por_local\\17_02_06_A.csv",
+    "nome_arquivo": "17_02_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "17.02.07 A": {
+    "localizacao": "17.02.07 A",
+    "arquivo": "output\\inventario_por_local\\17_02_07_A.csv",
+    "nome_arquivo": "17_02_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "17.03.01 A": {
+    "localizacao": "17.03.01 A",
+    "arquivo": "output\\inventario_por_local\\17_03_01_A.csv",
+    "nome_arquivo": "17_03_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.03.02 A": {
+    "localizacao": "17.03.02 A",
+    "arquivo": "output\\inventario_por_local\\17_03_02_A.csv",
+    "nome_arquivo": "17_03_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.03.03 A": {
+    "localizacao": "17.03.03 A",
+    "arquivo": "output\\inventario_por_local\\17_03_03_A.csv",
+    "nome_arquivo": "17_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.03.04 A": {
+    "localizacao": "17.03.04 A",
+    "arquivo": "output\\inventario_por_local\\17_03_04_A.csv",
+    "nome_arquivo": "17_03_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "17.03.05 A": {
+    "localizacao": "17.03.05 A",
+    "arquivo": "output\\inventario_por_local\\17_03_05_A.csv",
+    "nome_arquivo": "17_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "17.03.06 A": {
+    "localizacao": "17.03.06 A",
+    "arquivo": "output\\inventario_por_local\\17_03_06_A.csv",
+    "nome_arquivo": "17_03_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "17.03.07 A": {
+    "localizacao": "17.03.07 A",
+    "arquivo": "output\\inventario_por_local\\17_03_07_A.csv",
+    "nome_arquivo": "17_03_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "17.04.01 A": {
+    "localizacao": "17.04.01 A",
+    "arquivo": "output\\inventario_por_local\\17_04_01_A.csv",
+    "nome_arquivo": "17_04_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 25
+  },
+  "17.04.02 A": {
+    "localizacao": "17.04.02 A",
+    "arquivo": "output\\inventario_por_local\\17_04_02_A.csv",
+    "nome_arquivo": "17_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 32
+  },
+  "17.04.03 A": {
+    "localizacao": "17.04.03 A",
+    "arquivo": "output\\inventario_por_local\\17_04_03_A.csv",
+    "nome_arquivo": "17_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 19
+  },
+  "17.04.04 A": {
+    "localizacao": "17.04.04 A",
+    "arquivo": "output\\inventario_por_local\\17_04_04_A.csv",
+    "nome_arquivo": "17_04_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "17.04.05 A": {
+    "localizacao": "17.04.05 A",
+    "arquivo": "output\\inventario_por_local\\17_04_05_A.csv",
+    "nome_arquivo": "17_04_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.04.06 B": {
+    "localizacao": "17.04.06 B",
+    "arquivo": "output\\inventario_por_local\\17_04_06_B.csv",
+    "nome_arquivo": "17_04_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "17.04.07 A": {
+    "localizacao": "17.04.07 A",
+    "arquivo": "output\\inventario_por_local\\17_04_07_A.csv",
+    "nome_arquivo": "17_04_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "17.05.01 A": {
+    "localizacao": "17.05.01 A",
+    "arquivo": "output\\inventario_por_local\\17_05_01_A.csv",
+    "nome_arquivo": "17_05_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "17.05.02 A": {
+    "localizacao": "17.05.02 A",
+    "arquivo": "output\\inventario_por_local\\17_05_02_A.csv",
+    "nome_arquivo": "17_05_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 32
+  },
+  "17.05.03 A": {
+    "localizacao": "17.05.03 A",
+    "arquivo": "output\\inventario_por_local\\17_05_03_A.csv",
+    "nome_arquivo": "17_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "17.05.04 A": {
+    "localizacao": "17.05.04 A",
+    "arquivo": "output\\inventario_por_local\\17_05_04_A.csv",
+    "nome_arquivo": "17_05_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "17.05.05 A": {
+    "localizacao": "17.05.05 A",
+    "arquivo": "output\\inventario_por_local\\17_05_05_A.csv",
+    "nome_arquivo": "17_05_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.05.06 A": {
+    "localizacao": "17.05.06 A",
+    "arquivo": "output\\inventario_por_local\\17_05_06_A.csv",
+    "nome_arquivo": "17_05_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.05.07 A": {
+    "localizacao": "17.05.07 A",
+    "arquivo": "output\\inventario_por_local\\17_05_07_A.csv",
+    "nome_arquivo": "17_05_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.06.01 A": {
+    "localizacao": "17.06.01 A",
+    "arquivo": "output\\inventario_por_local\\17_06_01_A.csv",
+    "nome_arquivo": "17_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "17.06.02 A": {
+    "localizacao": "17.06.02 A",
+    "arquivo": "output\\inventario_por_local\\17_06_02_A.csv",
+    "nome_arquivo": "17_06_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 71
+  },
+  "17.06.03 A": {
+    "localizacao": "17.06.03 A",
+    "arquivo": "output\\inventario_por_local\\17_06_03_A.csv",
+    "nome_arquivo": "17_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 19
+  },
+  "17.06.04 A": {
+    "localizacao": "17.06.04 A",
+    "arquivo": "output\\inventario_por_local\\17_06_04_A.csv",
+    "nome_arquivo": "17_06_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5786
+  },
+  "17.06.05 A": {
+    "localizacao": "17.06.05 A",
+    "arquivo": "output\\inventario_por_local\\17_06_05_A.csv",
+    "nome_arquivo": "17_06_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "17.06.07 A": {
+    "localizacao": "17.06.07 A",
+    "arquivo": "output\\inventario_por_local\\17_06_07_A.csv",
+    "nome_arquivo": "17_06_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "17.07.05 A": {
+    "localizacao": "17.07.05 A",
+    "arquivo": "output\\inventario_por_local\\17_07_05_A.csv",
+    "nome_arquivo": "17_07_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "17.08.01 A": {
+    "localizacao": "17.08.01 A",
+    "arquivo": "output\\inventario_por_local\\17_08_01_A.csv",
+    "nome_arquivo": "17_08_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.08.02 A": {
+    "localizacao": "17.08.02 A",
+    "arquivo": "output\\inventario_por_local\\17_08_02_A.csv",
+    "nome_arquivo": "17_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 104
+  },
+  "17.08.04 A": {
+    "localizacao": "17.08.04 A",
+    "arquivo": "output\\inventario_por_local\\17_08_04_A.csv",
+    "nome_arquivo": "17_08_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "17.08.05 A": {
+    "localizacao": "17.08.05 A",
+    "arquivo": "output\\inventario_por_local\\17_08_05_A.csv",
+    "nome_arquivo": "17_08_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "17.09.01 A": {
+    "localizacao": "17.09.01 A",
+    "arquivo": "output\\inventario_por_local\\17_09_01_A.csv",
+    "nome_arquivo": "17_09_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "17.09.02 A": {
+    "localizacao": "17.09.02 A",
+    "arquivo": "output\\inventario_por_local\\17_09_02_A.csv",
+    "nome_arquivo": "17_09_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 47
+  },
+  "17.09.03 A": {
+    "localizacao": "17.09.03 A",
+    "arquivo": "output\\inventario_por_local\\17_09_03_A.csv",
+    "nome_arquivo": "17_09_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 58
+  },
+  "17.09.04 A": {
+    "localizacao": "17.09.04 A",
+    "arquivo": "output\\inventario_por_local\\17_09_04_A.csv",
+    "nome_arquivo": "17_09_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 40
+  },
+  "17.09.05 A": {
+    "localizacao": "17.09.05 A",
+    "arquivo": "output\\inventario_por_local\\17_09_05_A.csv",
+    "nome_arquivo": "17_09_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 122
+  },
+  "17.09.06 A": {
+    "localizacao": "17.09.06 A",
+    "arquivo": "output\\inventario_por_local\\17_09_06_A.csv",
+    "nome_arquivo": "17_09_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 32
+  },
+  "17.09.07 A": {
+    "localizacao": "17.09.07 A",
+    "arquivo": "output\\inventario_por_local\\17_09_07_A.csv",
+    "nome_arquivo": "17_09_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 25
+  },
+  "17.10.01 A": {
+    "localizacao": "17.10.01 A",
+    "arquivo": "output\\inventario_por_local\\17_10_01_A.csv",
+    "nome_arquivo": "17_10_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "17.10.02 A": {
+    "localizacao": "17.10.02 A",
+    "arquivo": "output\\inventario_por_local\\17_10_02_A.csv",
+    "nome_arquivo": "17_10_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "17.10.02 B": {
+    "localizacao": "17.10.02 B",
+    "arquivo": "output\\inventario_por_local\\17_10_02_B.csv",
+    "nome_arquivo": "17_10_02_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "17.10.03 A": {
+    "localizacao": "17.10.03 A",
+    "arquivo": "output\\inventario_por_local\\17_10_03_A.csv",
+    "nome_arquivo": "17_10_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.10.03 B": {
+    "localizacao": "17.10.03 B",
+    "arquivo": "output\\inventario_por_local\\17_10_03_B.csv",
+    "nome_arquivo": "17_10_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "17.10.04 A": {
+    "localizacao": "17.10.04 A",
+    "arquivo": "output\\inventario_por_local\\17_10_04_A.csv",
+    "nome_arquivo": "17_10_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "17.10.04 B": {
+    "localizacao": "17.10.04 B",
+    "arquivo": "output\\inventario_por_local\\17_10_04_B.csv",
+    "nome_arquivo": "17_10_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.10.05 A": {
+    "localizacao": "17.10.05 A",
+    "arquivo": "output\\inventario_por_local\\17_10_05_A.csv",
+    "nome_arquivo": "17_10_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "17.10.05 B": {
+    "localizacao": "17.10.05 B",
+    "arquivo": "output\\inventario_por_local\\17_10_05_B.csv",
+    "nome_arquivo": "17_10_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "17.10.06": {
+    "localizacao": "17.10.06",
+    "arquivo": "output\\inventario_por_local\\17_10_06.csv",
+    "nome_arquivo": "17_10_06.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "17.10.06 A": {
+    "localizacao": "17.10.06 A",
+    "arquivo": "output\\inventario_por_local\\17_10_06_A.csv",
+    "nome_arquivo": "17_10_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.10.07 A": {
+    "localizacao": "17.10.07 A",
+    "arquivo": "output\\inventario_por_local\\17_10_07_A.csv",
+    "nome_arquivo": "17_10_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "17.11.01 A": {
+    "localizacao": "17.11.01 A",
+    "arquivo": "output\\inventario_por_local\\17_11_01_A.csv",
+    "nome_arquivo": "17_11_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.11.01 B": {
+    "localizacao": "17.11.01 B",
+    "arquivo": "output\\inventario_por_local\\17_11_01_B.csv",
+    "nome_arquivo": "17_11_01_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.11.02 A": {
+    "localizacao": "17.11.02 A",
+    "arquivo": "output\\inventario_por_local\\17_11_02_A.csv",
+    "nome_arquivo": "17_11_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "17.11.03 A": {
+    "localizacao": "17.11.03 A",
+    "arquivo": "output\\inventario_por_local\\17_11_03_A.csv",
+    "nome_arquivo": "17_11_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.11.03 B": {
+    "localizacao": "17.11.03 B",
+    "arquivo": "output\\inventario_por_local\\17_11_03_B.csv",
+    "nome_arquivo": "17_11_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "17.11.04 A": {
+    "localizacao": "17.11.04 A",
+    "arquivo": "output\\inventario_por_local\\17_11_04_A.csv",
+    "nome_arquivo": "17_11_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "17.11.05 A": {
+    "localizacao": "17.11.05 A",
+    "arquivo": "output\\inventario_por_local\\17_11_05_A.csv",
+    "nome_arquivo": "17_11_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 60
+  },
+  "17.11.06 A": {
+    "localizacao": "17.11.06 A",
+    "arquivo": "output\\inventario_por_local\\17_11_06_A.csv",
+    "nome_arquivo": "17_11_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "17.11.07 A": {
+    "localizacao": "17.11.07 A",
+    "arquivo": "output\\inventario_por_local\\17_11_07_A.csv",
+    "nome_arquivo": "17_11_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "18.01.01 B": {
+    "localizacao": "18.01.01 B",
+    "arquivo": "output\\inventario_por_local\\18_01_01_B.csv",
+    "nome_arquivo": "18_01_01_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "18.01.02 A": {
+    "localizacao": "18.01.02 A",
+    "arquivo": "output\\inventario_por_local\\18_01_02_A.csv",
+    "nome_arquivo": "18_01_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "18.01.02 B": {
+    "localizacao": "18.01.02 B",
+    "arquivo": "output\\inventario_por_local\\18_01_02_B.csv",
+    "nome_arquivo": "18_01_02_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "18.01.03 A": {
+    "localizacao": "18.01.03 A",
+    "arquivo": "output\\inventario_por_local\\18_01_03_A.csv",
+    "nome_arquivo": "18_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "18.01.03 B": {
+    "localizacao": "18.01.03 B",
+    "arquivo": "output\\inventario_por_local\\18_01_03_B.csv",
+    "nome_arquivo": "18_01_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "18.01.04 A": {
+    "localizacao": "18.01.04 A",
+    "arquivo": "output\\inventario_por_local\\18_01_04_A.csv",
+    "nome_arquivo": "18_01_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "18.01.04 B": {
+    "localizacao": "18.01.04 B",
+    "arquivo": "output\\inventario_por_local\\18_01_04_B.csv",
+    "nome_arquivo": "18_01_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": -1
+  },
+  "18.01.05 A": {
+    "localizacao": "18.01.05 A",
+    "arquivo": "output\\inventario_por_local\\18_01_05_A.csv",
+    "nome_arquivo": "18_01_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 38
+  },
+  "18.01.06 A": {
+    "localizacao": "18.01.06 A",
+    "arquivo": "output\\inventario_por_local\\18_01_06_A.csv",
+    "nome_arquivo": "18_01_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "18.01.06 B": {
+    "localizacao": "18.01.06 B",
+    "arquivo": "output\\inventario_por_local\\18_01_06_B.csv",
+    "nome_arquivo": "18_01_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "18.01.07 A": {
+    "localizacao": "18.01.07 A",
+    "arquivo": "output\\inventario_por_local\\18_01_07_A.csv",
+    "nome_arquivo": "18_01_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "18.01.07 B": {
+    "localizacao": "18.01.07 B",
+    "arquivo": "output\\inventario_por_local\\18_01_07_B.csv",
+    "nome_arquivo": "18_01_07_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "18.02.01 A": {
+    "localizacao": "18.02.01 A",
+    "arquivo": "output\\inventario_por_local\\18_02_01_A.csv",
+    "nome_arquivo": "18_02_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "18.02.02 A": {
+    "localizacao": "18.02.02 A",
+    "arquivo": "output\\inventario_por_local\\18_02_02_A.csv",
+    "nome_arquivo": "18_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "18.02.03 A": {
+    "localizacao": "18.02.03 A",
+    "arquivo": "output\\inventario_por_local\\18_02_03_A.csv",
+    "nome_arquivo": "18_02_03_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 13
+  },
+  "18.02.03 B": {
+    "localizacao": "18.02.03 B",
+    "arquivo": "output\\inventario_por_local\\18_02_03_B.csv",
+    "nome_arquivo": "18_02_03_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "18.02.04 A": {
+    "localizacao": "18.02.04 A",
+    "arquivo": "output\\inventario_por_local\\18_02_04_A.csv",
+    "nome_arquivo": "18_02_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "18.02.04 B": {
+    "localizacao": "18.02.04 B",
+    "arquivo": "output\\inventario_por_local\\18_02_04_B.csv",
+    "nome_arquivo": "18_02_04_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": -1
+  },
+  "18.02.05 A": {
+    "localizacao": "18.02.05 A",
+    "arquivo": "output\\inventario_por_local\\18_02_05_A.csv",
+    "nome_arquivo": "18_02_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "18.02.06 A": {
+    "localizacao": "18.02.06 A",
+    "arquivo": "output\\inventario_por_local\\18_02_06_A.csv",
+    "nome_arquivo": "18_02_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "18.02.07 A": {
+    "localizacao": "18.02.07 A",
+    "arquivo": "output\\inventario_por_local\\18_02_07_A.csv",
+    "nome_arquivo": "18_02_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "18.03.01 A": {
+    "localizacao": "18.03.01 A",
+    "arquivo": "output\\inventario_por_local\\18_03_01_A.csv",
+    "nome_arquivo": "18_03_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 16
+  },
+  "18.03.01 B": {
+    "localizacao": "18.03.01 B",
+    "arquivo": "output\\inventario_por_local\\18_03_01_B.csv",
+    "nome_arquivo": "18_03_01_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "18.03.02 A": {
+    "localizacao": "18.03.02 A",
+    "arquivo": "output\\inventario_por_local\\18_03_02_A.csv",
+    "nome_arquivo": "18_03_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 43
+  },
+  "18.03.03 A": {
+    "localizacao": "18.03.03 A",
+    "arquivo": "output\\inventario_por_local\\18_03_03_A.csv",
+    "nome_arquivo": "18_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 31
+  },
+  "18.03.04 A": {
+    "localizacao": "18.03.04 A",
+    "arquivo": "output\\inventario_por_local\\18_03_04_A.csv",
+    "nome_arquivo": "18_03_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 46
+  },
+  "18.03.05 A": {
+    "localizacao": "18.03.05 A",
+    "arquivo": "output\\inventario_por_local\\18_03_05_A.csv",
+    "nome_arquivo": "18_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 7
+  },
+  "18.03.05 B": {
+    "localizacao": "18.03.05 B",
+    "arquivo": "output\\inventario_por_local\\18_03_05_B.csv",
+    "nome_arquivo": "18_03_05_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "18.03.06 A": {
+    "localizacao": "18.03.06 A",
+    "arquivo": "output\\inventario_por_local\\18_03_06_A.csv",
+    "nome_arquivo": "18_03_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "18.03.06 B": {
+    "localizacao": "18.03.06 B",
+    "arquivo": "output\\inventario_por_local\\18_03_06_B.csv",
+    "nome_arquivo": "18_03_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "18.03.07 A": {
+    "localizacao": "18.03.07 A",
+    "arquivo": "output\\inventario_por_local\\18_03_07_A.csv",
+    "nome_arquivo": "18_03_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "18.04.01 A": {
+    "localizacao": "18.04.01 A",
+    "arquivo": "output\\inventario_por_local\\18_04_01_A.csv",
+    "nome_arquivo": "18_04_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 17
+  },
+  "18.04.02 A": {
+    "localizacao": "18.04.02 A",
+    "arquivo": "output\\inventario_por_local\\18_04_02_A.csv",
+    "nome_arquivo": "18_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 114
+  },
+  "18.04.03 A": {
+    "localizacao": "18.04.03 A",
+    "arquivo": "output\\inventario_por_local\\18_04_03_A.csv",
+    "nome_arquivo": "18_04_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "18.04.04 A": {
+    "localizacao": "18.04.04 A",
+    "arquivo": "output\\inventario_por_local\\18_04_04_A.csv",
+    "nome_arquivo": "18_04_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "18.04.05 A": {
+    "localizacao": "18.04.05 A",
+    "arquivo": "output\\inventario_por_local\\18_04_05_A.csv",
+    "nome_arquivo": "18_04_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "18.04.06 A": {
+    "localizacao": "18.04.06 A",
+    "arquivo": "output\\inventario_por_local\\18_04_06_A.csv",
+    "nome_arquivo": "18_04_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 14
+  },
+  "18.04.07 A": {
+    "localizacao": "18.04.07 A",
+    "arquivo": "output\\inventario_por_local\\18_04_07_A.csv",
+    "nome_arquivo": "18_04_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "18.05.01 A": {
+    "localizacao": "18.05.01 A",
+    "arquivo": "output\\inventario_por_local\\18_05_01_A.csv",
+    "nome_arquivo": "18_05_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 32
+  },
+  "18.05.02 A": {
+    "localizacao": "18.05.02 A",
+    "arquivo": "output\\inventario_por_local\\18_05_02_A.csv",
+    "nome_arquivo": "18_05_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 15
+  },
+  "18.05.03 A": {
+    "localizacao": "18.05.03 A",
+    "arquivo": "output\\inventario_por_local\\18_05_03_A.csv",
+    "nome_arquivo": "18_05_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 566
+  },
+  "18.05.04 A": {
+    "localizacao": "18.05.04 A",
+    "arquivo": "output\\inventario_por_local\\18_05_04_A.csv",
+    "nome_arquivo": "18_05_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "18.05.05 A": {
+    "localizacao": "18.05.05 A",
+    "arquivo": "output\\inventario_por_local\\18_05_05_A.csv",
+    "nome_arquivo": "18_05_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "18.05.06 A": {
+    "localizacao": "18.05.06 A",
+    "arquivo": "output\\inventario_por_local\\18_05_06_A.csv",
+    "nome_arquivo": "18_05_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "18.05.07 A": {
+    "localizacao": "18.05.07 A",
+    "arquivo": "output\\inventario_por_local\\18_05_07_A.csv",
+    "nome_arquivo": "18_05_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 17
+  },
+  "18.06.01 A": {
+    "localizacao": "18.06.01 A",
+    "arquivo": "output\\inventario_por_local\\18_06_01_A.csv",
+    "nome_arquivo": "18_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 111
+  },
+  "18.06.02 A": {
+    "localizacao": "18.06.02 A",
+    "arquivo": "output\\inventario_por_local\\18_06_02_A.csv",
+    "nome_arquivo": "18_06_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 594
+  },
+  "18.06.03 A": {
+    "localizacao": "18.06.03 A",
+    "arquivo": "output\\inventario_por_local\\18_06_03_A.csv",
+    "nome_arquivo": "18_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 143
+  },
+  "18.06.04 A": {
+    "localizacao": "18.06.04 A",
+    "arquivo": "output\\inventario_por_local\\18_06_04_A.csv",
+    "nome_arquivo": "18_06_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 100
+  },
+  "18.06.05 A": {
+    "localizacao": "18.06.05 A",
+    "arquivo": "output\\inventario_por_local\\18_06_05_A.csv",
+    "nome_arquivo": "18_06_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 90
+  },
+  "18.06.06 A": {
+    "localizacao": "18.06.06 A",
+    "arquivo": "output\\inventario_por_local\\18_06_06_A.csv",
+    "nome_arquivo": "18_06_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "18.07.01 A": {
+    "localizacao": "18.07.01 A",
+    "arquivo": "output\\inventario_por_local\\18_07_01_A.csv",
+    "nome_arquivo": "18_07_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 184
+  },
+  "18.07.02 A": {
+    "localizacao": "18.07.02 A",
+    "arquivo": "output\\inventario_por_local\\18_07_02_A.csv",
+    "nome_arquivo": "18_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 60
+  },
+  "18.07.03 A": {
+    "localizacao": "18.07.03 A",
+    "arquivo": "output\\inventario_por_local\\18_07_03_A.csv",
+    "nome_arquivo": "18_07_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 92
+  },
+  "18.07.04 A": {
+    "localizacao": "18.07.04 A",
+    "arquivo": "output\\inventario_por_local\\18_07_04_A.csv",
+    "nome_arquivo": "18_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 32
+  },
+  "18.07.05 A": {
+    "localizacao": "18.07.05 A",
+    "arquivo": "output\\inventario_por_local\\18_07_05_A.csv",
+    "nome_arquivo": "18_07_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "18.07.06 A": {
+    "localizacao": "18.07.06 A",
+    "arquivo": "output\\inventario_por_local\\18_07_06_A.csv",
+    "nome_arquivo": "18_07_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "18.07.06 B": {
+    "localizacao": "18.07.06 B",
+    "arquivo": "output\\inventario_por_local\\18_07_06_B.csv",
+    "nome_arquivo": "18_07_06_B.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "18.07.07 A": {
+    "localizacao": "18.07.07 A",
+    "arquivo": "output\\inventario_por_local\\18_07_07_A.csv",
+    "nome_arquivo": "18_07_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "18.08.01 A": {
+    "localizacao": "18.08.01 A",
+    "arquivo": "output\\inventario_por_local\\18_08_01_A.csv",
+    "nome_arquivo": "18_08_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 12
+  },
+  "18.08.02 A": {
+    "localizacao": "18.08.02 A",
+    "arquivo": "output\\inventario_por_local\\18_08_02_A.csv",
+    "nome_arquivo": "18_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 172
+  },
+  "18.08.03 A": {
+    "localizacao": "18.08.03 A",
+    "arquivo": "output\\inventario_por_local\\18_08_03_A.csv",
+    "nome_arquivo": "18_08_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 83
+  },
+  "18.08.04 A": {
+    "localizacao": "18.08.04 A",
+    "arquivo": "output\\inventario_por_local\\18_08_04_A.csv",
+    "nome_arquivo": "18_08_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "18.08.05 A": {
+    "localizacao": "18.08.05 A",
+    "arquivo": "output\\inventario_por_local\\18_08_05_A.csv",
+    "nome_arquivo": "18_08_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 30
+  },
+  "18.08.06 A": {
+    "localizacao": "18.08.06 A",
+    "arquivo": "output\\inventario_por_local\\18_08_06_A.csv",
+    "nome_arquivo": "18_08_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 52
+  },
+  "18.09.01 A": {
+    "localizacao": "18.09.01 A",
+    "arquivo": "output\\inventario_por_local\\18_09_01_A.csv",
+    "nome_arquivo": "18_09_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 106
+  },
+  "18.09.02 A": {
+    "localizacao": "18.09.02 A",
+    "arquivo": "output\\inventario_por_local\\18_09_02_A.csv",
+    "nome_arquivo": "18_09_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 256
+  },
+  "18.09.03 A": {
+    "localizacao": "18.09.03 A",
+    "arquivo": "output\\inventario_por_local\\18_09_03_A.csv",
+    "nome_arquivo": "18_09_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 250
+  },
+  "18.09.04 A": {
+    "localizacao": "18.09.04 A",
+    "arquivo": "output\\inventario_por_local\\18_09_04_A.csv",
+    "nome_arquivo": "18_09_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 29
+  },
+  "18.09.06 A": {
+    "localizacao": "18.09.06 A",
+    "arquivo": "output\\inventario_por_local\\18_09_06_A.csv",
+    "nome_arquivo": "18_09_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "18.09.07 A": {
+    "localizacao": "18.09.07 A",
+    "arquivo": "output\\inventario_por_local\\18_09_07_A.csv",
+    "nome_arquivo": "18_09_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 8
+  },
+  "18.10.01 A": {
+    "localizacao": "18.10.01 A",
+    "arquivo": "output\\inventario_por_local\\18_10_01_A.csv",
+    "nome_arquivo": "18_10_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 114
+  },
+  "18.10.02 A": {
+    "localizacao": "18.10.02 A",
+    "arquivo": "output\\inventario_por_local\\18_10_02_A.csv",
+    "nome_arquivo": "18_10_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 163
+  },
+  "18.10.03 A": {
+    "localizacao": "18.10.03 A",
+    "arquivo": "output\\inventario_por_local\\18_10_03_A.csv",
+    "nome_arquivo": "18_10_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 107
+  },
+  "18.10.04 A": {
+    "localizacao": "18.10.04 A",
+    "arquivo": "output\\inventario_por_local\\18_10_04_A.csv",
+    "nome_arquivo": "18_10_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 40
+  },
+  "18.10.05 A": {
+    "localizacao": "18.10.05 A",
+    "arquivo": "output\\inventario_por_local\\18_10_05_A.csv",
+    "nome_arquivo": "18_10_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 85
+  },
+  "18.10.06 A": {
+    "localizacao": "18.10.06 A",
+    "arquivo": "output\\inventario_por_local\\18_10_06_A.csv",
+    "nome_arquivo": "18_10_06_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 17
+  },
+  "18.10.07 A": {
+    "localizacao": "18.10.07 A",
+    "arquivo": "output\\inventario_por_local\\18_10_07_A.csv",
+    "nome_arquivo": "18_10_07_A.csv",
+    "total_itens": 2,
+    "estoque_sistema_total": 16
+  },
+  "18.11.01 A": {
+    "localizacao": "18.11.01 A",
+    "arquivo": "output\\inventario_por_local\\18_11_01_A.csv",
+    "nome_arquivo": "18_11_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1421
+  },
+  "19.01.02 A": {
+    "localizacao": "19.01.02 A",
+    "arquivo": "output\\inventario_por_local\\19_01_02_A.csv",
+    "nome_arquivo": "19_01_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 142
+  },
+  "19.01.03 A": {
+    "localizacao": "19.01.03 A",
+    "arquivo": "output\\inventario_por_local\\19_01_03_A.csv",
+    "nome_arquivo": "19_01_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 142
+  },
+  "19.01.04 A": {
+    "localizacao": "19.01.04 A",
+    "arquivo": "output\\inventario_por_local\\19_01_04_A.csv",
+    "nome_arquivo": "19_01_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1070
+  },
+  "19.01.05 A": {
+    "localizacao": "19.01.05 A",
+    "arquivo": "output\\inventario_por_local\\19_01_05_A.csv",
+    "nome_arquivo": "19_01_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 240
+  },
+  "19.01.06 A": {
+    "localizacao": "19.01.06 A",
+    "arquivo": "output\\inventario_por_local\\19_01_06_A.csv",
+    "nome_arquivo": "19_01_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 405
+  },
+  "19.02.02 A": {
+    "localizacao": "19.02.02 A",
+    "arquivo": "output\\inventario_por_local\\19_02_02_A.csv",
+    "nome_arquivo": "19_02_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1473
+  },
+  "19.02.03 A": {
+    "localizacao": "19.02.03 A",
+    "arquivo": "output\\inventario_por_local\\19_02_03_A.csv",
+    "nome_arquivo": "19_02_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 64
+  },
+  "19.02.04 A": {
+    "localizacao": "19.02.04 A",
+    "arquivo": "output\\inventario_por_local\\19_02_04_A.csv",
+    "nome_arquivo": "19_02_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 55
+  },
+  "19.02.05 A": {
+    "localizacao": "19.02.05 A",
+    "arquivo": "output\\inventario_por_local\\19_02_05_A.csv",
+    "nome_arquivo": "19_02_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 280
+  },
+  "19.03.01 A": {
+    "localizacao": "19.03.01 A",
+    "arquivo": "output\\inventario_por_local\\19_03_01_A.csv",
+    "nome_arquivo": "19_03_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 30
+  },
+  "19.03.02 A": {
+    "localizacao": "19.03.02 A",
+    "arquivo": "output\\inventario_por_local\\19_03_02_A.csv",
+    "nome_arquivo": "19_03_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 19
+  },
+  "19.03.03 A": {
+    "localizacao": "19.03.03 A",
+    "arquivo": "output\\inventario_por_local\\19_03_03_A.csv",
+    "nome_arquivo": "19_03_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 35
+  },
+  "19.03.04 A": {
+    "localizacao": "19.03.04 A",
+    "arquivo": "output\\inventario_por_local\\19_03_04_A.csv",
+    "nome_arquivo": "19_03_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "19.03.05 A": {
+    "localizacao": "19.03.05 A",
+    "arquivo": "output\\inventario_por_local\\19_03_05_A.csv",
+    "nome_arquivo": "19_03_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 13
+  },
+  "19.03.06 A": {
+    "localizacao": "19.03.06 A",
+    "arquivo": "output\\inventario_por_local\\19_03_06_A.csv",
+    "nome_arquivo": "19_03_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 24
+  },
+  "19.03.07 A": {
+    "localizacao": "19.03.07 A",
+    "arquivo": "output\\inventario_por_local\\19_03_07_A.csv",
+    "nome_arquivo": "19_03_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 23
+  },
+  "19.04.01 A": {
+    "localizacao": "19.04.01 A",
+    "arquivo": "output\\inventario_por_local\\19_04_01_A.csv",
+    "nome_arquivo": "19_04_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "19.04.02 A": {
+    "localizacao": "19.04.02 A",
+    "arquivo": "output\\inventario_por_local\\19_04_02_A.csv",
+    "nome_arquivo": "19_04_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "19.04.04 A": {
+    "localizacao": "19.04.04 A",
+    "arquivo": "output\\inventario_por_local\\19_04_04_A.csv",
+    "nome_arquivo": "19_04_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "19.04.06 A": {
+    "localizacao": "19.04.06 A",
+    "arquivo": "output\\inventario_por_local\\19_04_06_A.csv",
+    "nome_arquivo": "19_04_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "19.05.01 A": {
+    "localizacao": "19.05.01 A",
+    "arquivo": "output\\inventario_por_local\\19_05_01_A.csv",
+    "nome_arquivo": "19_05_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "19.05.05 A": {
+    "localizacao": "19.05.05 A",
+    "arquivo": "output\\inventario_por_local\\19_05_05_A.csv",
+    "nome_arquivo": "19_05_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "19.06.01 A": {
+    "localizacao": "19.06.01 A",
+    "arquivo": "output\\inventario_por_local\\19_06_01_A.csv",
+    "nome_arquivo": "19_06_01_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 20
+  },
+  "19.06.03 A": {
+    "localizacao": "19.06.03 A",
+    "arquivo": "output\\inventario_por_local\\19_06_03_A.csv",
+    "nome_arquivo": "19_06_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "19.06.04 A": {
+    "localizacao": "19.06.04 A",
+    "arquivo": "output\\inventario_por_local\\19_06_04_A.csv",
+    "nome_arquivo": "19_06_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "19.06.05 A": {
+    "localizacao": "19.06.05 A",
+    "arquivo": "output\\inventario_por_local\\19_06_05_A.csv",
+    "nome_arquivo": "19_06_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 9
+  },
+  "19.06.06 A": {
+    "localizacao": "19.06.06 A",
+    "arquivo": "output\\inventario_por_local\\19_06_06_A.csv",
+    "nome_arquivo": "19_06_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 2
+  },
+  "19.06.07 A": {
+    "localizacao": "19.06.07 A",
+    "arquivo": "output\\inventario_por_local\\19_06_07_A.csv",
+    "nome_arquivo": "19_06_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "19.07.02 A": {
+    "localizacao": "19.07.02 A",
+    "arquivo": "output\\inventario_por_local\\19_07_02_A.csv",
+    "nome_arquivo": "19_07_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "19.07.03 A": {
+    "localizacao": "19.07.03 A",
+    "arquivo": "output\\inventario_por_local\\19_07_03_A.csv",
+    "nome_arquivo": "19_07_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "19.07.04 A": {
+    "localizacao": "19.07.04 A",
+    "arquivo": "output\\inventario_por_local\\19_07_04_A.csv",
+    "nome_arquivo": "19_07_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 11
+  },
+  "19.07.05 A": {
+    "localizacao": "19.07.05 A",
+    "arquivo": "output\\inventario_por_local\\19_07_05_A.csv",
+    "nome_arquivo": "19_07_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "19.07.06 A": {
+    "localizacao": "19.07.06 A",
+    "arquivo": "output\\inventario_por_local\\19_07_06_A.csv",
+    "nome_arquivo": "19_07_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "19.07.07 A": {
+    "localizacao": "19.07.07 A",
+    "arquivo": "output\\inventario_por_local\\19_07_07_A.csv",
+    "nome_arquivo": "19_07_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "19.08.02 A": {
+    "localizacao": "19.08.02 A",
+    "arquivo": "output\\inventario_por_local\\19_08_02_A.csv",
+    "nome_arquivo": "19_08_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 0
+  },
+  "19.08.03 A": {
+    "localizacao": "19.08.03 A",
+    "arquivo": "output\\inventario_por_local\\19_08_03_A.csv",
+    "nome_arquivo": "19_08_03_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 3
+  },
+  "19.08.04 A": {
+    "localizacao": "19.08.04 A",
+    "arquivo": "output\\inventario_por_local\\19_08_04_A.csv",
+    "nome_arquivo": "19_08_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "19.08.05 A": {
+    "localizacao": "19.08.05 A",
+    "arquivo": "output\\inventario_por_local\\19_08_05_A.csv",
+    "nome_arquivo": "19_08_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 1
+  },
+  "19.08.06 A": {
+    "localizacao": "19.08.06 A",
+    "arquivo": "output\\inventario_por_local\\19_08_06_A.csv",
+    "nome_arquivo": "19_08_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 4
+  },
+  "19.08.07": {
+    "localizacao": "19.08.07",
+    "arquivo": "output\\inventario_por_local\\19_08_07.csv",
+    "nome_arquivo": "19_08_07.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "19.09.02 A": {
+    "localizacao": "19.09.02 A",
+    "arquivo": "output\\inventario_por_local\\19_09_02_A.csv",
+    "nome_arquivo": "19_09_02_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 10
+  },
+  "19.09.04 A": {
+    "localizacao": "19.09.04 A",
+    "arquivo": "output\\inventario_por_local\\19_09_04_A.csv",
+    "nome_arquivo": "19_09_04_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "19.09.05 A": {
+    "localizacao": "19.09.05 A",
+    "arquivo": "output\\inventario_por_local\\19_09_05_A.csv",
+    "nome_arquivo": "19_09_05_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 5
+  },
+  "19.09.06 A": {
+    "localizacao": "19.09.06 A",
+    "arquivo": "output\\inventario_por_local\\19_09_06_A.csv",
+    "nome_arquivo": "19_09_06_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "19.09.07 A": {
+    "localizacao": "19.09.07 A",
+    "arquivo": "output\\inventario_por_local\\19_09_07_A.csv",
+    "nome_arquivo": "19_09_07_A.csv",
+    "total_itens": 1,
+    "estoque_sistema_total": 6
+  },
+  "SEM_LOCALIZACAO": {
+    "localizacao": "SEM_LOCALIZACAO",
+    "arquivo": "output\\inventario_por_local\\SEM_LOCALIZACAO.csv",
+    "nome_arquivo": "SEM_LOCALIZACAO.csv",
+    "total_itens": 97,
+    "estoque_sistema_total": -6641
+  }
+}
